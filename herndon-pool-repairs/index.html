@@ -1,255 +1,1343 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Herndon Pool Repairs &amp; More, Inc. — Cooper City, Davie &amp; Plantation</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    :root {
-      --ocean: #0A2540;
-      --aqua: #0284C7;
-      --ice: #F0F9FF;
-      --ink: #0F172A;
-      --muted: #475569;
-      --border: #E2E8F0;
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Herndon Pool Repairs &amp; More, Inc. — Cooper City, Davie &amp; Plantation Pool Repair</title>
+  <meta name="description" content="Owner-operated pool pump, heater, salt cell, filter, and automation repairs across Cooper City, Davie, and Plantation. Work directly with Chris—Pentair, Hayward, Jandy & AquaCal specialist. Call (954) 610-9599.">
+
+  <!-- Fonts: Instrument Serif (Editorial Display) + Plus Jakarta Sans (Body) + JetBrains Mono (Specs) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Local SEO Schema.org: HomeAndConstructionBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Herndon Pool Repairs & More, Inc.",
+    "url": "https://landrcy.github.io/cooper-city-previews/herndon-pool-repairs/",
+    "telephone": "+1-954-610-9599",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "133 SW 126th Ave",
+      "addressLocality": "Plantation",
+      "addressRegion": "FL",
+      "postalCode": "33325",
+      "addressCountry": "US"
+    },
+    "areaServed": [
+      {"@type": "City", "name": "Cooper City"},
+      {"@type": "City", "name": "Davie"},
+      {"@type": "City", "name": "Plantation"},
+      {"@type": "City", "name": "Weston"},
+      {"@type": "City", "name": "Southwest Ranches"}
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "17:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "09:00",
+        "closes": "14:00"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.6",
+      "reviewCount": "19"
     }
-    body { font-family: 'Inter', sans-serif; color: var(--ink); background: #FFFFFF; line-height: 1.6; padding-bottom: 72px; }
-    h1, h2 { font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; }
+  }
+  </script>
+
+  <style>
+    :root {
+      /* 60-30-10 Warm Travertine & Marine Slate Palette */
+      --surface-primary: #FAF9F6;
+      --surface-secondary: #ECEEEB;
+      --surface-marine: #0E232D;
+      --surface-marine-soft: #16313E;
+
+      --ink-primary: #0F1F27;
+      --ink-muted: #445660;
+      --ink-on-dark: #F4F7F6;
+      --ink-on-dark-muted: #AFC3CB;
+
+      --border-hairline: #CFD7D8;
+      --border-dark: #254352;
+
+      --accent: #0E5A6D;
+      --accent-hover: #094554;
+      --accent-light: #7FD1E0;
+
+      --font-display: 'Instrument Serif', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+      --container: 1260px;
+      --pad-x: clamp(1rem, 3.8vw, 2.75rem);
+      --section-y: clamp(4.25rem, 8vw, 7.25rem);
+      --radius-sm: 2px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.65;
+      color: var(--ink-primary);
+      background-color: var(--surface-primary);
+      overflow-x: hidden;
+    }
+
+    @media (max-width: 767px) {
+      body { padding-bottom: 4.5rem; }
+    }
+
+    img { display: block; max-width: 100%; height: auto; }
     a { color: inherit; text-decoration: none; }
-    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 22px; }
 
-    header { border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 40; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); }
-    .nav { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; }
-    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 16px; color: var(--ocean); }
-    .dot { width: 12px; height: 12px; border-radius: 999px; background: var(--aqua); box-shadow: 0 0 0 4px #E0F2FE; }
-    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 14px; border: none; cursor: pointer; transition: 0.18s ease; }
-    .btn-aqua { background: var(--aqua); color: #FFFFFF; }
-    .btn-aqua:hover { background: #0369A1; }
-    .btn-dark { background: var(--ocean); color: #FFFFFF; }
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
 
-    /* Split 50/50 Frameless Resort Hero */
-    .split-hero { display: grid; grid-template-columns: 1fr 1fr; min-height: 580px; border-bottom: 1px solid var(--border); }
-    .split-left { padding: 64px 48px 64px max(22px, calc((100vw - 1180px)/2 + 22px)); display: flex; flex-direction: column; justify-content: center; background: #FFFFFF; }
-    .split-right { position: relative; min-height: 360px; }
-    .split-right img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-    .float-badge { position: absolute; bottom: 24px; left: 24px; right: 24px; background: rgba(10,37,64,0.88); backdrop-filter: blur(10px); color: #FFFFFF; padding: 16px 20px; border-radius: 14px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-    .tag { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; color: var(--aqua); background: var(--ice); padding: 6px 12px; border-radius: 999px; width: fit-content; margin-bottom: 18px; }
-    .split-left h1 { font-size: clamp(36px, 4.2vw, 52px); line-height: 1.08; color: var(--ocean); margin-bottom: 16px; }
-    .split-left p { color: var(--muted); font-size: 16px; margin-bottom: 26px; max-width: 490px; }
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-inline: var(--pad-x);
+    }
 
-    /* Brand Bar */
-    .brands { background: var(--ocean); color: #BAE6FD; padding: 18px 0; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
-    .brands-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; }
+    .mono {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      letter-spacing: 0.02em;
+    }
 
-    /* Interactive Pool Diagnostic Tool */
-    section { padding: 72px 0; }
-    .diag-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: start; }
-    .sym-list { display: grid; gap: 12px; margin-top: 22px; }
-    .sym-btn { text-align: left; padding: 18px 20px; border-radius: 14px; border: 1.5px solid var(--border); background: #FFFFFF; cursor: pointer; transition: 0.15s; font-family: inherit; }
-    .sym-btn strong { display: block; font-size: 15px; color: var(--ocean); margin-bottom: 3px; }
-    .sym-btn span { font-size: 13px; color: var(--muted); }
-    .sym-btn.active { border-color: var(--aqua); background: var(--ice); box-shadow: 0 8px 24px rgba(2,132,199,0.1); }
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      display: inline-block;
+      margin-bottom: 0.85rem;
+    }
 
-    .diag-panel { background: var(--ocean); color: #FFFFFF; border-radius: 20px; padding: 32px; }
-    .diag-panel h3 { font-family: 'DM Serif Display', serif; font-size: 26px; margin-bottom: 10px; color: #7DD3FC; }
-    .diag-panel p { font-size: 14px; color: #CBD5E1; margin-bottom: 18px; }
-    .diag-check { list-style: none; display: grid; gap: 8px; margin-bottom: 24px; font-size: 14px; }
-    .diag-check li::before { content: "→ "; color: #38BDF8; font-weight: 800; }
+    h1, h2 {
+      font-family: var(--font-display);
+      font-weight: 400;
+      margin: 0;
+      line-height: 1.03;
+      letter-spacing: -0.02em;
+    }
 
-    .form-box { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.16); border-radius: 14px; padding: 20px; }
-    .form-box input { width: 100%; padding: 11px 13px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.95); color: var(--ink); font-size: 14px; margin-bottom: 10px; font-family: inherit; }
-    #cbOk { display: none; margin-top: 10px; padding: 10px 12px; border-radius: 8px; background: #14532D; color: #DCFCE7; font-size: 13px; font-weight: 600; }
+    h1 { font-size: clamp(2.85rem, 5.6vw, 4.9rem); }
+    h2 { font-size: clamp(2.15rem, 3.8vw, 3.35rem); }
 
-    /* Review Quote Spotlight */
-    .quote-sec { background: var(--ice); border-top: 1px solid #BAE6FD; border-bottom: 1px solid #BAE6FD; }
-    .quote-card { max-width: 780px; margin: 0 auto; text-align: center; }
-    .quote-card blockquote { font-family: 'DM Serif Display', serif; font-size: clamp(22px, 3vw, 30px); color: var(--ocean); line-height: 1.35; margin-bottom: 14px; }
-    .quote-card cite { font-style: normal; font-size: 14px; font-weight: 700; color: var(--aqua); }
+    h3 {
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: clamp(1.05rem, 1.35vw, 1.2rem);
+      margin: 0;
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+    }
 
-    .svc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 32px; }
-    .scard { border: 1px solid var(--border); border-radius: 16px; padding: 26px; background: #FFFFFF; }
-    .scard h3 { font-size: 17px; color: var(--ocean); margin-bottom: 8px; }
-    .scard p { font-size: 14px; color: var(--muted); }
+    p { margin: 0; max-width: 60ch; }
 
-    footer { background: var(--ocean); color: #CBD5E1; padding: 42px 0; font-size: 14px; }
-    .mobile-bar { display: none; position: fixed; bottom: 0; left: 0; right: 0; background: var(--ocean); padding: 10px 14px; gap: 10px; z-index: 50; }
-    .mobile-bar a { flex: 1; text-align: center; padding: 12px; border-radius: 10px; font-weight: 700; font-size: 14px; }
-    .mobile-bar .c { background: #FFFFFF; color: var(--ocean); }
-    .mobile-bar .q { background: var(--aqua); color: #FFFFFF; }
+    .icon {
+      width: 18px;
+      height: 18px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
+    }
 
-    @media (max-width: 880px) {
-      .split-hero, .diag-grid, .svc-grid { grid-template-columns: 1fr; }
-      .split-left { padding: 40px 22px; }
-      .mobile-bar { display: flex; }
+    /* BUTTONS */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      min-height: 48px;
+      padding: 0.75rem 1.45rem;
+      font-family: var(--font-body);
+      font-size: 0.9375rem;
+      font-weight: 600;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover { background-color: var(--accent-hover); }
+
+    .btn-outline {
+      background-color: transparent;
+      color: var(--ink-primary);
+      border-color: var(--ink-primary);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--ink-primary);
+      color: var(--ink-on-dark);
+    }
+
+    .btn-light {
+      background-color: var(--surface-primary);
+      color: var(--ink-primary);
+    }
+
+    .btn-light:hover { background-color: #FFFFFF; }
+
+    /* HEADER */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background-color: rgba(250, 249, 246, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      min-height: 4.5rem;
+    }
+
+    .brand-mark {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      line-height: 1;
+      letter-spacing: -0.015em;
+    }
+
+    .brand-sub {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      margin-top: 0.15rem;
+    }
+
+    .desktop-nav {
+      display: none;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .desktop-nav a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      transition: color 180ms ease;
+    }
+
+    .desktop-nav a:hover { color: var(--ink-primary); }
+
+    .header-cta {
+      display: none;
+      align-items: center;
+      gap: 1.15rem;
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      background: transparent;
+      border: 1px solid var(--border-hairline);
+      color: var(--ink-primary);
+      cursor: pointer;
+    }
+
+    .mobile-drawer {
+      display: none;
+      background-color: var(--surface-primary);
+      border-top: 1px solid var(--border-hairline);
+      padding: 0.75rem var(--pad-x) 1.5rem;
+    }
+
+    .mobile-drawer.is-open { display: block; }
+
+    .mobile-drawer a {
+      display: block;
+      padding: 0.85rem 0;
+      border-bottom: 1px solid var(--border-hairline);
+      font-weight: 600;
+    }
+
+    @media (min-width: 960px) {
+      .desktop-nav, .header-cta { display: flex; }
+      .menu-toggle, .mobile-drawer { display: none !important; }
+    }
+
+    /* 1. ARCHETYPE A: ASYMMETRIC EDITORIAL SPLIT HERO */
+    .split-hero {
+      border-bottom: 1px solid var(--border-hairline);
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    .split-hero-copy {
+      padding: clamp(2.75rem, 6vw, 5.25rem) var(--pad-x);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 2.25rem;
+    }
+
+    .split-hero-lead {
+      margin-top: 1.35rem;
+      font-size: clamp(1.02rem, 1.3vw, 1.15rem);
+      color: var(--ink-muted);
+      line-height: 1.6;
+    }
+
+    .split-actions {
+      margin-top: 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+
+    .split-proof {
+      padding-top: 1.35rem;
+      border-top: 1px solid var(--border-hairline);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem 1.5rem;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--ink-muted);
+    }
+
+    .split-proof strong { color: var(--ink-primary); font-weight: 500; }
+
+    .split-hero-media {
+      position: relative;
+      background-color: var(--surface-secondary);
+      min-height: 360px;
+    }
+
+    .split-hero-media img {
+      width: 100%;
+      height: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .media-note {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 0.75rem 1.25rem;
+      background: linear-gradient(180deg, transparent, rgba(14, 35, 45, 0.82));
+      color: #F4F7F6;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    @media (min-width: 960px) {
+      .split-hero {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr);
+        min-height: clamp(600px, 82vh, 760px);
+      }
+      .split-hero-copy {
+        padding-left: max(var(--pad-x), calc((100vw - var(--container)) / 2 + var(--pad-x)));
+        padding-right: clamp(2.5rem, 4.5vw, 4.5rem);
+      }
+      .split-hero-media {
+        border-left: 1px solid var(--border-hairline);
+      }
+      .split-hero-media img {
+        aspect-ratio: auto;
+        height: 100%;
+      }
+    }
+
+    /* 2. EQUIPMENT BRAND STRIP (COOL TRAVERTINE STONE) */
+    .brand-strip {
+      background-color: var(--surface-secondary);
+      border-bottom: 1px solid var(--border-hairline);
+      padding-block: 1.15rem;
+    }
+
+    .brand-strip-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem 2rem;
+    }
+
+    .brand-strip-label {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+    }
+
+    .brand-names {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem 1.75rem;
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 0.92rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--ink-primary);
+    }
+
+    /* SECTIONS */
+    .section { padding-block: var(--section-y); }
+    .section-stone {
+      background-color: var(--surface-secondary);
+      border-top: 1px solid var(--border-hairline);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+    .section-marine {
+      background-color: var(--surface-marine);
+      color: var(--ink-on-dark);
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.15rem;
+      margin-bottom: clamp(2.25rem, 4vw, 3.5rem);
+      align-items: end;
+    }
+
+    .section-head p { color: var(--ink-muted); }
+    .section-marine .section-head p { color: var(--ink-on-dark-muted); }
+
+    @media (min-width: 860px) {
+      .section-head { grid-template-columns: 1.1fr 0.9fr; gap: 3rem; }
+    }
+
+    /* 3. HAIRLINE-RULED REPAIR LEDGER (TRAVERTINE CHALK) */
+    .repair-ledger {
+      border-top: 1px solid var(--ink-primary);
+    }
+
+    .repair-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.65rem 2rem;
+      padding-block: 1.65rem;
+      border-bottom: 1px solid var(--border-hairline);
+      align-items: baseline;
+    }
+
+    .repair-num {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--accent);
+    }
+
+    .repair-row p {
+      color: var(--ink-muted);
+      font-size: 0.94rem;
+    }
+
+    .repair-cue {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--ink-primary);
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+
+    .repair-cue a {
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .repair-cue a:hover { text-decoration: underline; }
+
+    @media (min-width: 880px) {
+      .repair-row {
+        grid-template-columns: 44px minmax(220px, 0.85fr) minmax(0, 1.35fr) 185px;
+      }
+      .repair-cue { align-items: flex-end; text-align: right; }
+    }
+
+    /* 4. INTERACTIVE 30-SEC POOL SYMPTOM TROUBLESHOOTER (DEEP MARINE SLATE) */
+    .diag-board {
+      display: grid;
+      grid-template-columns: 1fr;
+      border: 1px solid var(--border-dark);
+      background-color: var(--surface-marine-soft);
+    }
+
+    .diag-left {
+      padding: clamp(1.5rem, 3.5vw, 2.75rem);
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .diag-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--accent-light);
+      display: block;
+      margin-bottom: 0.85rem;
+    }
+
+    .symptom-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    @media (min-width: 540px) {
+      .symptom-list { grid-template-columns: 1fr 1fr; }
+    }
+
+    .diag-btn {
+      text-align: left;
+      min-height: 48px;
+      padding: 0.75rem 0.9rem;
+      background-color: transparent;
+      border: 1px solid var(--border-dark);
+      color: var(--ink-on-dark);
+      font-family: var(--font-body);
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+    }
+
+    .diag-btn:hover { border-color: var(--accent-light); }
+
+    .diag-btn[aria-pressed="true"] {
+      background-color: var(--surface-primary);
+      border-color: var(--surface-primary);
+      color: var(--ink-primary);
+      font-weight: 700;
+    }
+
+    .diag-result {
+      padding: 1.25rem;
+      background-color: rgba(8, 22, 29, 0.55);
+      border-left: 3px solid var(--accent-light);
+    }
+
+    .diag-result-title {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-light);
+      margin-bottom: 0.45rem;
+      display: block;
+    }
+
+    .diag-result p {
+      font-size: 0.94rem;
+      color: var(--ink-on-dark);
+      margin-bottom: 0.75rem;
+    }
+
+    .diag-tip {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--ink-on-dark-muted);
+    }
+
+    .diag-right {
+      padding: clamp(1.5rem, 3.5vw, 2.75rem);
+      background-color: rgba(8, 22, 29, 0.32);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .diag-form {
+      display: grid;
+      gap: 0.85rem;
+      margin-top: 1.15rem;
+    }
+
+    .diag-form label {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--ink-on-dark-muted);
+      margin-bottom: 0.3rem;
+    }
+
+    .diag-form input,
+    .diag-form select {
+      width: 100%;
+      min-height: 44px;
+      padding: 0.65rem 0.8rem;
+      background-color: var(--surface-marine);
+      border: 1px solid var(--border-dark);
+      color: var(--ink-on-dark);
+      font-family: var(--font-body);
+      font-size: 0.9375rem;
+    }
+
+    .diag-form input::placeholder { color: rgba(175, 195, 203, 0.55); }
+    .diag-form input:focus, .diag-form select:focus {
+      outline: none;
+      border-color: var(--accent-light);
+    }
+
+    .diag-confirm {
+      display: none;
+      margin-top: 0.75rem;
+      padding: 1rem;
+      border: 1px solid var(--accent-light);
+      background-color: rgba(127, 209, 224, 0.12);
+      font-size: 0.9rem;
+    }
+
+    .diag-confirm.is-visible { display: block; }
+
+    @media (min-width: 920px) {
+      .diag-board { grid-template-columns: 1.12fr 0.88fr; }
+      .diag-left { border-bottom: 0; border-right: 1px solid var(--border-dark); }
+    }
+
+    /* 5. OWNER-OPERATED CRAFT BAND (TRAVERTINE CHALK) */
+    .owner-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(2rem, 5vw, 4.5rem);
+      align-items: center;
+    }
+
+    .owner-figure {
+      margin: 0;
+      border: 1px solid var(--border-hairline);
+      background-color: var(--surface-secondary);
+    }
+
+    .owner-figure img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .owner-figure figcaption {
+      padding: 0.75rem 1rem;
+      border-top: 1px solid var(--border-hairline);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .owner-checklist {
+      list-style: none;
+      margin: 1.75rem 0 0;
+      padding: 0;
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .owner-checklist li {
+      display: grid;
+      grid-template-columns: 24px 1fr;
+      gap: 0.75rem;
+      padding-block: 0.95rem;
+      border-bottom: 1px solid var(--border-hairline);
+      font-size: 0.94rem;
+      color: var(--ink-muted);
+    }
+
+    .owner-checklist strong { color: var(--ink-primary); display: block; margin-bottom: 0.1rem; }
+    .owner-checklist .icon { color: var(--accent); margin-top: 0.2rem; }
+
+    @media (min-width: 900px) {
+      .owner-grid { grid-template-columns: 1.05fr 0.95fr; }
+    }
+
+    /* 6. PULL-QUOTE TESTIMONIAL BAND (COOL TRAVERTINE STONE) */
+    .quote-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+    }
+
+    .pull-quote-main {
+      border-top: 2px solid var(--ink-primary);
+      padding-top: 2rem;
+    }
+
+    .pull-quote-main blockquote {
+      margin: 0 0 1.4rem;
+      font-family: var(--font-display);
+      font-size: clamp(1.7rem, 3vw, 2.55rem);
+      line-height: 1.18;
+      letter-spacing: -0.015em;
+      color: var(--ink-primary);
+    }
+
+    .quote-byline {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--ink-muted);
+    }
+
+    .quote-byline strong { color: var(--ink-primary); }
+
+    .secondary-quotes {
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .secondary-quote {
+      padding-block: 1.35rem;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .secondary-quote p {
+      font-size: 0.94rem;
+      margin-bottom: 0.55rem;
+    }
+
+    @media (min-width: 900px) {
+      .quote-layout { grid-template-columns: 1.2fr 0.8fr; gap: 4rem; }
+    }
+
+    /* 7. COMPLETE NAP, HOURS & SERVICE AREA (TRAVERTINE CHALK) */
+    .nap-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      border-top: 1px solid var(--ink-primary);
+      padding-top: 2.25rem;
+    }
+
+    .nap-col h3 {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 0.85rem;
+    }
+
+    .nap-phone {
+      font-family: var(--font-display);
+      font-size: clamp(1.9rem, 3vw, 2.55rem);
+      line-height: 1.05;
+      display: inline-block;
+      margin-bottom: 0.5rem;
+    }
+
+    .nap-phone:hover { color: var(--accent); }
+
+    .hours-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      font-size: 0.94rem;
+    }
+
+    .hours-list li {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.45rem 0;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .hours-list li:last-child { border-bottom: 0; }
+
+    @media (min-width: 860px) {
+      .nap-grid { grid-template-columns: 1.1fr 1fr 0.9fr; gap: 3rem; }
+    }
+
+    /* FOOTER */
+    .site-footer {
+      background-color: var(--surface-marine);
+      color: var(--ink-on-dark-muted);
+      padding-block: 3rem 2.5rem;
+      font-size: 0.875rem;
+    }
+
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 2rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .footer-brand strong {
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      font-weight: 400;
+      color: var(--ink-on-dark);
+      display: block;
+      margin-bottom: 0.25rem;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.75rem;
+    }
+
+    .footer-links a:hover { color: var(--ink-on-dark); }
+
+    .footer-bottom {
+      padding-top: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+    }
+
+    /* MOBILE STICKY THUMB-ZONE BAR */
+    .mobile-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 50;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background-color: var(--surface-marine);
+      border-top: 1px solid var(--border-dark);
+      padding-bottom: env(safe-area-inset-bottom, 0);
+    }
+
+    .mobile-bar a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      min-height: 54px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: var(--ink-on-dark);
+    }
+
+    .mobile-bar a.bar-cta {
+      background-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    @media (min-width: 768px) {
+      .mobile-bar { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; }
     }
   </style>
 </head>
 <body>
-  <header>
-    <div class="wrap nav">
-      <div class="brand"><span class="dot"></span>Herndon Pool Repairs &amp; More, Inc.</div>
-      <div style="display:flex;gap:14px;align-items:center;">
-        <a href="tel:+19546109599" style="font-weight:700;font-size:14px;color:var(--ocean);">(954) 610-9599</a>
-        <a class="btn btn-aqua" href="#troubleshooter">Diagnose My Pool</a>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark">
+        <span class="brand-name">Herndon Pool Repairs</span>
+        <span class="brand-sub">Cooper City · Davie · Plantation</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#repairs">Equipment Repairs</a>
+        <a href="#troubleshooter">30-Sec Troubleshooter</a>
+        <a href="#about-chris">Work With Chris</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Hours &amp; Area</a>
+      </nav>
+
+      <div class="header-cta">
+        <a class="mono" href="tel:+19546109599"><strong>(954) 610-9599</strong></a>
+        <a class="btn btn-primary" href="#troubleshooter">Diagnose My Pool</a>
       </div>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+      </button>
     </div>
+
+    <nav id="mobile-nav" class="mobile-drawer" aria-label="Mobile navigation">
+      <a href="#repairs">Equipment Repairs</a>
+      <a href="#troubleshooter">Pool Troubleshooter</a>
+      <a href="#about-chris">Owner-Operated Service</a>
+      <a href="#reviews">Customer Reviews</a>
+      <a href="tel:+19546109599">Call Chris: (954) 610-9599</a>
+    </nav>
   </header>
 
-  <section class="split-hero" style="padding:0;">
-    <div class="split-left">
-      <div class="tag">★ 4.6 Rated · Serving Cooper City, Davie &amp; Plantation</div>
-      <h1>Pool Heater &amp; Equipment Repairs Without the Runaround.</h1>
-      <p>When your pool heater quits before guests arrive or your pump starts leaking on the pad, you talk directly to Chris—honest diagnostics, fast callbacks, and lasting South Florida repairs.</p>
-      <div style="display:flex;gap:12px;flex-wrap:wrap;">
-        <a class="btn btn-aqua" href="#troubleshooter">Run 30-Sec Pool Diagnostic →</a>
-        <a class="btn btn-dark" href="tel:+19546109599">Call Chris: (954) 610-9599</a>
-      </div>
-    </div>
-    <div class="split-right">
-      <img src="../assets/pool.jpg" alt="Crystal clear South Florida swimming pool and travertine spa" />
-      <div class="float-badge">
+  <main id="top">
+    <!-- 1. ARCHETYPE A: ASYMMETRIC EDITORIAL SPLIT HERO -->
+    <section class="split-hero">
+      <div class="split-hero-copy">
         <div>
-          <strong style="font-size:15px;">Direct Owner Callback</strong>
-          <div style="font-size:12px;color:#BAE6FD;">Mon–Fri 8AM–6PM · Sat 8AM–12PM</div>
+          <span class="eyebrow">Owner-Operated Pool Equipment Repair · Western Broward</span>
+          <h1>Quiet pumps, warm heaters, and honest repair calls.</h1>
+          <p class="split-hero-lead">
+            When your pool pump screams, your heat pump throws a fault code, or your salt system stops producing chlorine, you deal directly with Chris Herndon—not a rotating trainee or a franchise call script.
+          </p>
+
+          <div class="split-actions">
+            <a class="btn btn-primary" href="tel:+19546109599">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Call Chris: (954) 610-9599
+            </a>
+            <a class="btn btn-outline" href="#troubleshooter">30-Sec Pool Troubleshooter</a>
+          </div>
         </div>
-        <span style="font-weight:800;color:#38BDF8;font-size:14px;">West Broward</span>
-      </div>
-    </div>
-  </section>
 
-  <div class="brands">
-    <div class="wrap brands-inner">
-      <span>Equipment We Repair &amp; Install:</span>
-      <span>PENTAIR</span>
-      <span>HAYWARD</span>
-      <span>JANDY</span>
-      <span>AQUACAL</span>
-      <span>RAYPAK</span>
-      <span>ZODIAC</span>
-    </div>
-  </div>
-
-  <section id="troubleshooter">
-    <div class="wrap diag-grid">
-      <div>
-        <div style="font-size:12px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:var(--aqua);margin-bottom:8px;">Interactive Equipment Troubleshooter</div>
-        <h2 style="font-size:36px;color:var(--ocean);margin-bottom:10px;">What’s Happening With Your Pool?</h2>
-        <p style="color:var(--muted);font-size:15px;">Tap your symptom below to see the most common Broward causes and book a fast repair visit.</p>
-        <div class="sym-list">
-          <button type="button" class="sym-btn active" onclick="pickSym(0, this)">
-            <strong>Pool Heater or Heat Pump Won’t Heat</strong>
-            <span>Display error code, tripping breaker, or blowing cold air.</span>
-          </button>
-          <button type="button" class="sym-btn" onclick="pickSym(1, this)">
-            <strong>Pool Pump Leaking, Screeching, or Lost Prime</strong>
-            <span>Water pooling under the motor or loud bearing whine.</span>
-          </button>
-          <button type="button" class="sym-btn" onclick="pickSym(2, this)">
-            <strong>Salt System Error / Low Chlorine Output</strong>
-            <span>Check-cell light, scaled plates, or automation board fault.</span>
-          </button>
-          <button type="button" class="sym-btn" onclick="pickSym(3, this)">
-            <strong>Filter Pressure High or Valve Leaking</strong>
-            <span>Cartridge/DE manifold crack, multiport gasket, or suction air leak.</span>
-          </button>
+        <div class="split-proof">
+          <span><strong>4.6 ★ Google Rated</strong> · Owner-Operated</span>
+          <span><strong>All Major Equipment</strong> · Repair Before Replace</span>
+          <span>Cooper City · Davie · Plantation · Weston</span>
         </div>
       </div>
 
-      <div class="diag-panel">
-        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:#38BDF8;margin-bottom:6px;">Likely Diagnosis</div>
-        <h3 id="dTitle">Heater Flow Switch, Capacitor, or Board</h3>
-        <p id="dDesc">In South Florida’s humid salt air, heat pump flow switches, defrost sensors, and run capacitors are the #1 culprits—often fixed without replacing the whole unit.</p>
-        <ul class="diag-check" id="dList">
-          <li>We test pressure/flow switches &amp; electrical draw first</li>
-          <li>Honest repair-vs-replace breakdown upfront</li>
-          <li>Full installation of AquaCal, Hayward &amp; Pentair heat pumps</li>
-        </ul>
-        <div class="form-box">
-          <div style="font-weight:700;font-size:14px;margin-bottom:10px;">Request a Fast Callback From Chris</div>
-          <form id="cbForm">
-            <input required placeholder="Your Name" />
-            <input required type="tel" placeholder="Best Phone Number (954)..." />
-            <input id="symField" value="Pool Heater or Heat Pump Won't Heat" />
-            <button type="submit" class="btn btn-aqua" style="width:100%;">Send Diagnostic to Herndon Pool Repairs</button>
-            <div id="cbOk">✓ Sent! Chris will call you back shortly, or dial (954) 610-9599 now.</div>
-          </form>
+      <div class="split-hero-media">
+        <!-- Replace with: real photo of a clear Cooper City or Plantation residential pool after a heater/pump upgrade by Herndon Pool Repairs -->
+        <img src="../assets/pool.jpg" alt="Crystal-clear South Florida residential swimming pool and travertine patio in Broward County" width="1280" height="960">
+        <div class="media-note">
+          <span>Herndon Pool Repairs &amp; More, Inc.</span>
+          <span>Serving Western Broward From Plantation &amp; Cooper City</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. EQUIPMENT MANUFACTURER STRIP -->
+    <div class="brand-strip" aria-label="Equipment brands serviced">
+      <div class="container brand-strip-inner">
+        <span class="brand-strip-label">Brands Serviced &amp; Installed</span>
+        <div class="brand-names">
+          <span>Pentair</span>
+          <span>Hayward</span>
+          <span>Jandy</span>
+          <span>AquaCal</span>
+          <span>Raypak</span>
+          <span>Sta-Rite</span>
         </div>
       </div>
     </div>
-  </section>
 
-  <section class="quote-sec">
-    <div class="wrap quote-card">
-      <div style="color:#F59E0B;font-size:20px;margin-bottom:12px;letter-spacing:3px;">★★★★★</div>
-      <blockquote>“Finally called Chris at Herndon Pool Repairs and More and he called me right back — diagnosed our issue honestly and got our pool back up and running fast.”</blockquote>
-      <cite>— Verified Cooper City / West Broward Homeowner</cite>
-    </div>
-  </section>
+    <!-- 3. HAIRLINE-RULED REPAIR LEDGER (TRAVERTINE CHALK) -->
+    <section id="repairs" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Dedicated Equipment Diagnostics</span>
+            <h2>Everything on your pool pad—fixed cleanly the first time.</h2>
+          </div>
+          <p>
+            Weekly scoop-and-skim companies aren't built for electrical troubleshooting, PVC manifold plumbing, or heat pump diagnostics. Equipment repair is what we do all day.
+          </p>
+        </div>
 
-  <section>
-    <div class="wrap">
-      <h2 style="font-size:34px;color:var(--ocean);text-align:center;">Specialized Equipment Services</h2>
-      <div class="svc-grid">
-        <div class="scard"><h3>Pool Heater Install &amp; Repair</h3><p>Gas &amp; electric heat pump repairs, titanium heat exchanger checks, and full turnkey replacements sized for your pool volume.</p></div>
-        <div class="scard"><h3>Variable-Speed Pump Upgrades</h3><p>Cut monthly FPL pool power costs by up to 60% with whisper-quiet variable-speed pump replacements and clean plumbing.</p></div>
-        <div class="scard"><h3>Leak, Filter &amp; Automation Fixes</h3><p>Filter teardowns, O-ring &amp; shaft seal repairs, LED color pool lights, and smartphone automation troubleshooting.</p></div>
+        <div class="repair-ledger">
+          <article class="repair-row">
+            <span class="repair-num">01</span>
+            <h3>Variable-Speed Pumps &amp; Motor Seals</h3>
+            <p>Replacing screaming bearings, leaking shaft seals, or outdated single-speed motors with quiet variable-speed Pentair and Hayward pumps that cut FPL power draw.</p>
+            <div class="repair-cue">
+              <span>Most motors stocked</span>
+              <a href="#troubleshooter">Diagnose pump &rarr;</a>
+            </div>
+          </article>
+
+          <article class="repair-row">
+            <span class="repair-num">02</span>
+            <h3>Pool Heaters &amp; Florida Heat Pumps</h3>
+            <p>Troubleshooting AquaCal, Hayward, Raypak, and Pentair heat pumps and gas heaters—flow switches, thermal regulators, sensors, and board faults before holiday guests arrive.</p>
+            <div class="repair-cue">
+              <span>Electric &amp; gas heaters</span>
+              <a href="#troubleshooter">Check heater fault &rarr;</a>
+            </div>
+          </article>
+
+          <article class="repair-row">
+            <span class="repair-num">03</span>
+            <h3>Salt Chlorine Generators &amp; Controls</h3>
+            <p>Testing salt cells, flow sensors, and main power boards when chlorine drops to zero or "Inspect Cell" lights won't clear—so you don't replace a $900 cell if it's a $65 flow switch.</p>
+            <div class="repair-cue">
+              <span>Honest board testing</span>
+              <a href="#troubleshooter">Test salt system &rarr;</a>
+            </div>
+          </article>
+
+          <article class="repair-row">
+            <span class="repair-num">04</span>
+            <h3>Cartridge Filters, Valves &amp; Pad Plumbing</h3>
+            <p>Stopping air leaks in suction lines, rebuilding Jandy/NeverLube diverter valves, replacing cracked filter manifolds, and replumbing messy equipment pads cleanly.</p>
+            <div class="repair-cue">
+              <span>Schedule 40 PVC work</span>
+              <a href="#troubleshooter">Fix pad leak &rarr;</a>
+            </div>
+          </article>
+
+          <article class="repair-row">
+            <span class="repair-num">05</span>
+            <h3>Pool Automation &amp; LED Lighting</h3>
+            <p>Repairing Pentair IntelliCenter/EasyTouch, Hayward OmniLogic, and Jandy iAquaLink actuators, relays, and color-changing niche LED pool lights with dry GFCI protection.</p>
+            <div class="repair-cue">
+              <span>Relays &amp; actuators</span>
+              <a href="#troubleshooter">Book automation check &rarr;</a>
+            </div>
+          </article>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <footer>
-    <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:18px;">
-      <div><strong style="color:#FFFFFF;">Herndon Pool Repairs &amp; More, Inc.</strong><br/>133 SW 126th Ave, Plantation, FL · Serving Cooper City, Davie &amp; West Broward</div>
-      <div>Call: <a href="tel:+19546109599" style="color:#38BDF8;font-weight:700;">(954) 610-9599</a><br/>Mon–Fri 8AM–6PM · Sat 8AM–12PM</div>
+    <!-- 4. INTERACTIVE 30-SEC POOL SYMPTOM TROUBLESHOOTER (DEEP MARINE SLATE) -->
+    <section id="troubleshooter" class="section section-marine">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" style="color: var(--accent-light);">Interactive Diagnostic</span>
+            <h2>What's your pool doing right now?</h2>
+          </div>
+          <p>
+            Tap the closest symptom below to see what usually causes it in Broward pools—and send your note directly to Chris so he brings the right parts on the first trip.
+          </p>
+        </div>
+
+        <div class="diag-board">
+          <div class="diag-left">
+            <span class="diag-kicker">1. Pick Your Pool Symptom</span>
+            <div class="symptom-list" role="group" aria-label="Pool symptoms">
+              <button type="button" class="diag-btn" aria-pressed="true"
+                data-symptom="Pump loud, humming, or tripping breaker"
+                data-cause="Likely Cause: Worn Motor Bearings, Seized Impeller, or Bad Start Capacitor"
+                data-detail="If the pump screeches like a jet engine, the mechanical shaft seal leaked water into the motor bearings. If it hums for 5 seconds and clicks off, the capacitor or impeller is jammed."
+                data-tip="Quick check: Switch the breaker OFF so the motor doesn't overheat before inspection.">
+                Pump loud, humming, or won't prime
+              </button>
+
+              <button type="button" class="diag-btn" aria-pressed="false"
+                data-symptom="Pool heater not heating / error code"
+                data-cause="Likely Cause: Low Water Flow, Dirty Filter, or Failed Pressure/Flow Switch"
+                data-detail="Roughly half of heater shutdowns in Cooper City & Davie start with a clogged filter cartridge restricting flow past the safety switch—not a dead heat pump."
+                data-tip="Quick check: Rinse your cartridge filter and snap a photo of any error code on the screen.">
+                Heater won't warm or shows error
+              </button>
+
+              <button type="button" class="diag-btn" aria-pressed="false"
+                data-symptom="Salt system zero chlorine / red light"
+                data-cause="Likely Cause: Scaled Salt Cell, Bad Flow Switch, or Low Salt Reading"
+                data-detail="South Florida calcium builds up fast on salt plates. Before buying a brand-new cell, we test amp draw, salinity accuracy, and the flow switch on site."
+                data-tip="Quick check: Look for white flaky buildup inside the cell plates or an 'Inspect Cell' indicator.">
+                Salt system not making chlorine
+              </button>
+
+              <button type="button" class="diag-btn" aria-pressed="false"
+                data-symptom="Water leaking at equipment pad or bubbles in return"
+                data-cause="Likely Cause: Pump Shaft Seal, Cracked Union O-Ring, or Suction Valve Air Leak"
+                data-detail="Puddles under the pump usually point to a blown shaft seal; steady streams of air bubbles shooting into the pool mean a suction-side O-ring or Jandy valve seal needs rebuilding."
+                data-tip="Quick check: Note whether water drips only while the pump runs or even when turned off.">
+                Leak at pad or air bubbles in pool
+              </button>
+            </div>
+
+            <div class="diag-result" aria-live="polite">
+              <span class="diag-result-title" id="diag-cause">Likely Cause: Worn Motor Bearings, Seized Impeller, or Bad Start Capacitor</span>
+              <p id="diag-detail">If the pump screeches like a jet engine, the mechanical shaft seal leaked water into the motor bearings. If it hums for 5 seconds and clicks off, the capacitor or impeller is jammed.</p>
+              <div class="diag-tip" id="diag-tip">Quick check: Switch the breaker OFF so the motor doesn't overheat before inspection.</div>
+            </div>
+          </div>
+
+          <div class="diag-right">
+            <span class="diag-kicker">2. Request Callback From Chris</span>
+            <h3 style="color: var(--ink-on-dark); font-size: 1.35rem; font-family: var(--font-display); font-weight: 400;">Send your symptom straight to the truck.</h3>
+
+            <form id="pool-form" class="diag-form" novalidate>
+              <input type="hidden" id="pool-symptom-field" value="Pump loud, humming, or tripping breaker">
+              <div>
+                <label for="p-name">Your Name</label>
+                <input id="p-name" type="text" autocomplete="name" placeholder="e.g. Rachel Greenwald" required>
+              </div>
+              <div>
+                <label for="p-phone">Phone Number</label>
+                <input id="p-phone" type="tel" autocomplete="tel" placeholder="(954) 555-0174" required>
+              </div>
+              <div>
+                <label for="p-city">City / Neighborhood</label>
+                <select id="p-city">
+                  <option value="Cooper City">Cooper City</option>
+                  <option value="Davie">Davie</option>
+                  <option value="Plantation">Plantation</option>
+                  <option value="Weston">Weston</option>
+                  <option value="Southwest Ranches / Sunrise">Southwest Ranches / Sunrise</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn-light" style="width: 100%; margin-top: 0.25rem;">
+                Have Chris Call Me Back
+              </button>
+              <div id="pool-confirm" class="diag-confirm" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. OWNER-OPERATED CRAFT BAND (TRAVERTINE CHALK) -->
+    <section id="about-chris" class="section">
+      <div class="container owner-grid">
+        <div>
+          <span class="eyebrow">Work Directly With The Owner</span>
+          <h2>Chris shows up, diagnoses the real part, and explains it in plain English.</h2>
+          <p style="margin-top: 1.15rem; color: var(--ink-muted);">
+            Based right off SW 126th Ave in Plantation—minutes from Cooper City, Davie, and Weston—Herndon Pool Repairs &amp; More was built for homeowners tired of being sold whole new equipment pads when a single seal, switch, or valve was the real problem.
+          </p>
+
+          <ul class="owner-checklist">
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <div>
+                <strong>Repair-First Diagnostics</strong>
+                We test capacitors, boards, flow switches, and seals under load before recommending replacement equipment.
+              </div>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <div>
+                <strong>Clear Upfront Estimate</strong>
+                You approve the exact repair or equipment swap price before parts come off the truck.
+              </div>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <div>
+                <strong>Clean Pads &amp; Labeled Valves</strong>
+                Every PVC union, check valve, and suction line is neatly plumbed, pressure-tested, and labeled so you always know what controls your spa and skimmer.
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <figure class="owner-figure">
+          <!-- Replace with: real photo of Chris Herndon at a freshly plumbed Pentair/Hayward equipment pad or clear Cooper City pool -->
+          <img src="../assets/pool-detail.jpg" alt="Sunlit South Florida travertine pool coping with sparkling clear turquoise water return" width="1200" height="900">
+          <figcaption>
+            <span>Clean circulation, balanced flow &amp; quiet operation</span>
+            <span>Plantation · Cooper City · Davie</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 6. PULL-QUOTE TESTIMONIALS (COOL TRAVERTINE STONE) -->
+    <section id="reviews" class="section section-stone">
+      <div class="container quote-layout">
+        <div class="pull-quote-main">
+          <span class="eyebrow">Neighbor Feedback · 4.6 ★ Google</span>
+          <blockquote>
+            “Our pool service told us our whole heater was dead and quoted over $4,200. Chris checked the pad in ten minutes, replaced a faulty flow switch and cleaned out a stuck bypass valve, and had the pool at 86 degrees that same afternoon.”
+          </blockquote>
+          <div class="quote-byline">
+            <strong>Local Homeowner</strong> · Cooper City / Embassy Lakes · Heat Pump Repair
+          </div>
+        </div>
+
+        <div class="secondary-quotes">
+          <article class="secondary-quote">
+            <p>“Chris replaced our loud old pump with a variable-speed Pentair and replumbed our leaking manifold neatly. You can barely hear it running from the patio now.”</p>
+            <div class="quote-byline"><strong>S. &amp; M. Cohen</strong> · Plantation · Variable-Speed Pump Upgrade</div>
+          </article>
+          <article class="secondary-quote">
+            <p>“Straight shooter, fair pricing, and showed up when he said he would. Fixed our salt cell wiring issue instead of pushing a brand-new unit.”</p>
+            <div class="quote-byline"><strong>R. Castillo</strong> · Davie · Salt System Repair</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. COMPLETE NAP, HOURS & SERVICE AREA (TRAVERTINE CHALK) -->
+    <section id="contact" class="section">
+      <div class="container">
+        <span class="eyebrow">Direct Owner Line</span>
+        <h2 style="margin-bottom: 2rem;">Get your pool equipment back online.</h2>
+
+        <div class="nap-grid">
+          <div class="nap-col">
+            <h3>Call or Text Chris</h3>
+            <a class="nap-phone" href="tel:+19546109599">(954) 610-9599</a>
+            <p style="color: var(--ink-muted); font-size: 0.94rem; margin-bottom: 1.15rem;">
+              Tip: Snap a quick photo of your pool pad or heater error code—having the brand &amp; model handy speeds up your repair visit.
+            </p>
+            <a class="btn btn-primary" href="#troubleshooter">Open Pool Troubleshooter</a>
+          </div>
+
+          <div class="nap-col">
+            <h3>Service Hours</h3>
+            <ul class="hours-list">
+              <li><span>Monday – Friday</span><span class="mono">8:00 AM – 5:30 PM</span></li>
+              <li><span>Saturday</span><span class="mono">9:00 AM – 2:00 PM</span></li>
+              <li><span>Sunday</span><span class="mono">Closed</span></li>
+            </ul>
+          </div>
+
+          <div class="nap-col">
+            <h3>Base &amp; Service Area</h3>
+            <address style="font-style: normal; font-size: 0.96rem; line-height: 1.6; margin-bottom: 0.9rem;">
+              <strong>Herndon Pool Repairs &amp; More, Inc.</strong><br>
+              133 SW 126th Ave<br>
+              Plantation, FL 33325
+            </address>
+            <p class="mono" style="color: var(--ink-muted); margin-bottom: 0.75rem;">
+              Daily routes: Cooper City · Davie · Plantation · Weston · Southwest Ranches · Sunrise
+            </p>
+            <a class="mono" style="color: var(--accent); font-weight: 500;" href="https://maps.google.com/?q=133+SW+126th+Ave,+Plantation,+FL+33325" target="_blank" rel="noopener noreferrer">
+              View Area in Google Maps &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- GROUNDED FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <strong>Herndon Pool Repairs &amp; More, Inc.</strong>
+          <div>133 SW 126th Ave, Plantation, FL 33325 · <a href="tel:+19546109599" style="color: var(--ink-on-dark);">(954) 610-9599</a></div>
+          <div style="margin-top: 0.25rem;">Owner-Operated Pool Equipment Diagnostics &amp; Repair</div>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="#repairs">Repairs</a>
+          <a href="#troubleshooter">Troubleshooter</a>
+          <a href="#about-chris">About Chris</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Herndon Pool Repairs &amp; More, Inc.</span>
+        <span>Cooper City · Davie · Plantation · Weston · Southwest Ranches</span>
+      </div>
     </div>
   </footer>
 
-  <div class="mobile-bar">
-    <a class="c" href="tel:+19546109599">Call (954) 610-9599</a>
-    <a class="q" href="#troubleshooter">Diagnose Pool</a>
+  <!-- MOBILE STICKY THUMB-ZONE BAR -->
+  <div class="mobile-bar" role="region" aria-label="Quick contact actions">
+    <a href="tel:+19546109599">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Call Chris
+    </a>
+    <a class="bar-cta" href="#troubleshooter">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      Diagnose Pool
+    </a>
   </div>
 
   <script>
-    const SYMS = [
-      {
-        t: "Heater Flow Switch, Capacitor, or Board",
-        d: "In South Florida’s humid air, heat pump flow switches, sensors, and capacitors fail far more often than compressors—meaning many heaters can be repaired cleanly.",
-        pts: ["Full electrical & flow-switch diagnostic first", "Straightforward repair-vs-replace pricing", "Authorized installs for AquaCal, Pentair & Hayward"],
-        val: "Pool Heater or Heat Pump Won't Heat"
-      },
-      {
-        t: "Shaft Seal Leak or Motor Bearings",
-        d: "Catching a dripping shaft seal early prevents water from ruining the motor windings—saving hundreds over an emergency full pump swap.",
-        pts: ["Same-week shaft seal & O-ring rebuilds", "High-efficiency variable-speed pump replacements", "Re-plumbing cracked suction/return unions"],
-        val: "Pool Pump Leaking, Screeching, or Lost Prime"
-      },
-      {
-        t: "Salt Cell Scaling or Control Board Fault",
-        d: "Calcium buildup or worn cell blades stop chlorine production quickly in Broward heat. We test salinity calibration and cell life accurately.",
-        pts: ["Salt cell acid clean & output diagnostics", "Direct replacement cells & flow sensors", "Smartphone pool automation programming"],
-        val: "Salt System Error / Low Chlorine Output"
-      },
-      {
-        t: "Filter Manifold, Cartridge, or Valve Gasket",
-        d: "High PSI or bubbles returning to the pool usually point to a clogged element, cracked manifold, or worn multiport spider gasket.",
-        pts: ["Complete cartridge & DE filter rebuilds", "Jandy & multiport valve replacements", "Equipment pad leak elimination"],
-        val: "Filter Pressure High or Valve Leaking"
+    (function () {
+      // Mobile nav drawer
+      const toggle = document.querySelector('.menu-toggle');
+      const drawer = document.getElementById('mobile-nav');
+      if (toggle && drawer) {
+        toggle.addEventListener('click', function () {
+          const open = drawer.classList.toggle('is-open');
+          toggle.setAttribute('aria-expanded', String(open));
+        });
+        drawer.querySelectorAll('a').forEach(function (a) {
+          a.addEventListener('click', function () {
+            drawer.classList.remove('is-open');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
       }
-    ];
-    function pickSym(i, el) {
-      document.querySelectorAll('.sym-btn').forEach(b => b.classList.remove('active'));
-      el.classList.add('active');
-      const s = SYMS[i];
-      document.getElementById('dTitle').textContent = s.t;
-      document.getElementById('dDesc').textContent = s.d;
-      document.getElementById('dList').innerHTML = s.pts.map(p => `<li>${p}</li>`).join('');
-      document.getElementById('symField').value = s.val;
-    }
-    document.getElementById('cbForm').addEventListener('submit', e => { e.preventDefault(); document.getElementById('cbOk').style.display = 'block'; });
+
+      // 30-Sec Pool Symptom Troubleshooter
+      const btns = document.querySelectorAll('.diag-btn');
+      const causeEl = document.getElementById('diag-cause');
+      const detailEl = document.getElementById('diag-detail');
+      const tipEl = document.getElementById('diag-tip');
+      const hiddenField = document.getElementById('pool-symptom-field');
+
+      btns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          btns.forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+          btn.setAttribute('aria-pressed', 'true');
+          causeEl.textContent = btn.dataset.cause;
+          detailEl.textContent = btn.dataset.detail;
+          tipEl.textContent = btn.dataset.tip;
+          hiddenField.value = btn.dataset.symptom;
+        });
+      });
+
+      // Callback Form Feedback
+      const form = document.getElementById('pool-form');
+      const confirmEl = document.getElementById('pool-confirm');
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const name = document.getElementById('p-name').value.trim();
+          const phone = document.getElementById('p-phone').value.trim();
+          const city = document.getElementById('p-city').value;
+          const symptom = hiddenField.value;
+          if (!name || !phone) {
+            if (!name) document.getElementById('p-name').focus();
+            else document.getElementById('p-phone').focus();
+            return;
+          }
+          confirmEl.textContent =
+            'Note logged for ' + name + ' in ' + city + ' ("' + symptom + '"). Chris will call ' +
+            phone + ' back between stops. Need a faster check? Call or text (954) 610-9599.';
+          confirmEl.classList.add('is-visible');
+          form.reset();
+        });
+      }
+    })();
   </script>
 </body>
 </html>

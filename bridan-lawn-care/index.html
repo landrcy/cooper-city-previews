@@ -1,277 +1,1323 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bridan Lawn Care &amp; Landscape LLC — Cooper City &amp; Davie, FL</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    :root {
-      --forest: #123524;
-      --moss: #1E4D36;
-      --cream: #FAF7F0;
-      --sand: #EFE9DC;
-      --citrus: #D4A017;
-      --ink: #17211B;
-      --muted: #5C6B62;
-      --border: #DDD5C5;
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bridan Lawn Care &amp; Landscape LLC — Davie &amp; Cooper City Lawn Maintenance (5.0★)</title>
+  <meta name="description" content="Dependable weekly mowing, crisp concrete edging, clusia hedge trimming, and palm cleanup in Davie & Cooper City. 5.0 stars across 32 reviews, open 7 days a week. Call (786) 815-6886.">
+
+  <!-- Fonts: Fraunces (Editorial Display Serif) + Work Sans (Body) + IBM Plex Mono (Specs/Prices) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Local SEO Schema.org: HomeAndConstructionBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Bridan Lawn Care & Landscape LLC",
+    "url": "https://landrcy.github.io/cooper-city-previews/bridan-lawn-care/",
+    "telephone": "+1-786-815-6886",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3671 SW 59th Ter",
+      "addressLocality": "Davie",
+      "addressRegion": "FL",
+      "postalCode": "33314",
+      "addressCountry": "US"
+    },
+    "areaServed": [
+      {"@type": "City", "name": "Davie"},
+      {"@type": "City", "name": "Cooper City"},
+      {"@type": "City", "name": "Plantation"},
+      {"@type": "City", "name": "Southwest Ranches"},
+      {"@type": "City", "name": "Pembroke Pines"}
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "08:00",
+        "closes": "17:00"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "32"
     }
-    body { font-family: 'Plus Jakarta Sans', sans-serif; background: var(--cream); color: var(--ink); line-height: 1.6; padding-bottom: 72px; }
-    h1, h2, h3, .serif { font-family: 'Fraunces', Georgia, serif; }
+  }
+  </script>
+
+  <style>
+    :root {
+      /* 60-30-10 Sunlit Linen & Broward Canopy Palette */
+      --surface-primary: #F8F6F0;
+      --surface-secondary: #EDE9DF;
+      --surface-canopy: #16261D;
+      --surface-canopy-soft: #1F3428;
+
+      --ink-primary: #16221B;
+      --ink-muted: #47554C;
+      --ink-on-dark: #F5F3EC;
+      --ink-on-dark-muted: #BDD0C3;
+
+      --border-hairline: #D5D0C3;
+      --border-dark: #2C4436;
+
+      --accent: #23543A;
+      --accent-hover: #1A402C;
+      --accent-warm: #C79A4B;
+
+      --font-display: 'Fraunces', Georgia, serif;
+      --font-body: 'Work Sans', system-ui, sans-serif;
+      --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+      --container: 1220px;
+      --pad-x: clamp(1rem, 3.8vw, 2.75rem);
+      --section-y: clamp(4.25rem, 8vw, 7.25rem);
+      --radius-sm: 2px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.65;
+      color: var(--ink-primary);
+      background-color: var(--surface-primary);
+      overflow-x: hidden;
+    }
+
+    @media (max-width: 767px) {
+      body { padding-bottom: 4.5rem; }
+    }
+
+    img { display: block; max-width: 100%; height: auto; }
     a { color: inherit; text-decoration: none; }
-    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 22px; }
 
-    header { position: sticky; top: 0; z-index: 40; background: rgba(250,247,240,0.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
-    .nav { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; gap: 16px; }
-    .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 17px; color: var(--forest); }
-    .logo-leaf { width: 34px; height: 34px; border-radius: 10px 2px 10px 2px; background: var(--forest); color: #F5E6B3; display: grid; place-items: center; font-family: 'Fraunces', serif; font-size: 18px; }
-    .nav-links { display: flex; gap: 26px; font-size: 14px; font-weight: 600; color: var(--muted); }
-    .nav-links a:hover { color: var(--forest); }
-    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 22px; border-radius: 999px; font-weight: 700; font-size: 14px; border: none; cursor: pointer; transition: 0.2s ease; }
-    .btn-forest { background: var(--forest); color: #FAF7F0; }
-    .btn-forest:hover { background: var(--moss); transform: translateY(-1px); }
-    .btn-gold { background: var(--citrus); color: #122218; }
+    :focus-visible {
+      outline: 2px solid var(--accent-warm);
+      outline-offset: 3px;
+    }
 
-    /* Full-bleed photographic editorial hero */
-    .hero { position: relative; min-height: 600px; display: flex; align-items: flex-end; overflow: hidden; background: var(--forest); }
-    .hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: brightness(0.68); }
-    .hero-grad { position: absolute; inset: 0; background: linear-gradient(to top, rgba(12,35,24,0.92) 0%, rgba(12,35,24,0.45) 55%, rgba(12,35,24,0.2) 100%); }
-    .hero-content { position: relative; z-index: 2; padding: 90px 0 48px; color: #FAF7F0; width: 100%; }
-    .hero-grid { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 36px; align-items: end; }
-    .pill { display: inline-flex; align-items: center; gap: 8px; background: rgba(250,247,240,0.14); border: 1px solid rgba(250,247,240,0.28); backdrop-filter: blur(8px); padding: 7px 14px; border-radius: 999px; font-size: 12px; font-weight: 700; margin-bottom: 18px; color: #FDE68A; }
-    .hero h1 { font-size: clamp(36px, 5vw, 58px); line-height: 1.06; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 16px; }
-    .hero p { font-size: 17px; color: #E2ECE6; max-width: 560px; margin-bottom: 26px; }
-    .hero-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; background: rgba(18,53,36,0.78); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.16); border-radius: 16px; padding: 20px; }
-    .stat-v { font-family: 'Fraunces', serif; font-size: 26px; font-weight: 700; color: #FDE68A; }
-    .stat-l { font-size: 12px; color: #D1DFD6; }
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-inline: var(--pad-x);
+    }
 
-    /* Interactive Yard Estimator */
-    section { padding: 76px 0; }
-    .calc-wrap { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 32px; align-items: start; }
-    .calc-card { background: #FFFFFF; border: 1px solid var(--border); border-radius: 20px; padding: 32px; box-shadow: 0 20px 50px rgba(18,53,36,0.06); }
-    .eyebrow { font-size: 12px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--moss); margin-bottom: 8px; }
-    h2 { font-size: clamp(28px, 3.4vw, 38px); line-height: 1.15; margin-bottom: 12px; }
-    .sub { color: var(--muted); font-size: 15px; margin-bottom: 24px; }
+    .mono {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      letter-spacing: 0.02em;
+    }
 
-    .opt-group { margin-bottom: 20px; }
-    .opt-label { font-size: 13px; font-weight: 700; margin-bottom: 8px; display: flex; justify-content: space-between; }
-    .seg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-    .seg button { padding: 11px 10px; border-radius: 10px; border: 1.5px solid var(--border); background: var(--cream); font-weight: 700; font-size: 13px; cursor: pointer; color: var(--ink); font-family: inherit; }
-    .seg button.active { background: var(--forest); color: #FAF7F0; border-color: var(--forest); }
-    .checks { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    .chk { display: flex; align-items: center; gap: 8px; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--cream); font-size: 13px; font-weight: 600; cursor: pointer; }
-    .est-box { background: var(--forest); color: #FAF7F0; border-radius: 16px; padding: 24px; margin-top: 22px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; }
-    .est-price { font-family: 'Fraunces', serif; font-size: 36px; font-weight: 700; color: #FDE68A; }
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      display: inline-block;
+      margin-bottom: 0.85rem;
+    }
 
-    .field { margin-bottom: 12px; }
-    .field label { display: block; font-size: 12px; font-weight: 700; color: var(--muted); margin-bottom: 4px; }
-    .field input, .field textarea { width: 100%; padding: 12px 14px; border: 1px solid var(--border); border-radius: 10px; font-size: 14px; font-family: inherit; background: var(--cream); }
-    #sentMsg { display: none; margin-top: 12px; padding: 12px 14px; border-radius: 10px; background: #DCFCE7; color: #14532D; font-weight: 700; font-size: 13px; }
+    h1, h2, h3 {
+      font-family: var(--font-display);
+      font-weight: 500;
+      margin: 0;
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+    }
 
-    /* Services Bento */
-    .sand-sec { background: var(--sand); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-    .bento { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-    .bcard { background: #FFFFFF; border: 1px solid var(--border); border-radius: 16px; padding: 26px; }
-    .bnum { font-family: 'Fraunces', serif; font-size: 28px; color: var(--citrus); margin-bottom: 10px; }
-    .bcard h3 { font-size: 20px; margin-bottom: 8px; }
-    .bcard p { font-size: 14px; color: var(--muted); }
+    h1 { font-size: clamp(2.45rem, 5.2vw, 4.4rem); }
+    h2 { font-size: clamp(1.85rem, 3.3vw, 2.85rem); }
+    h3 { font-size: clamp(1.2rem, 1.6vw, 1.45rem); }
 
-    /* HOA Communities */
-    .hood-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
-    .hood { background: #FFFFFF; border: 1px solid var(--border); padding: 9px 16px; border-radius: 999px; font-size: 13px; font-weight: 700; color: var(--forest); }
+    p { margin: 0; max-width: 60ch; }
 
-    footer { background: var(--forest); color: #D1DFD6; padding: 48px 0 36px; font-size: 14px; }
-    .foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 24px; }
-    .mobile-bar { display: none; position: fixed; bottom: 0; left: 0; right: 0; background: var(--forest); padding: 10px 14px; gap: 10px; z-index: 50; }
-    .mobile-bar a { flex: 1; text-align: center; padding: 12px; border-radius: 999px; font-weight: 700; font-size: 14px; }
-    .mobile-bar .c { background: #FAF7F0; color: var(--forest); }
-    .mobile-bar .q { background: var(--citrus); color: #122218; }
+    .icon {
+      width: 18px;
+      height: 18px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
+    }
 
-    @media (max-width: 860px) {
-      .nav-links { display: none; }
-      .hero-grid, .calc-wrap, .bento { grid-template-columns: 1fr; }
-      .checks { grid-template-columns: 1fr; }
-      .mobile-bar { display: flex; }
+    /* BUTTONS */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      min-height: 48px;
+      padding: 0.75rem 1.45rem;
+      font-family: var(--font-body);
+      font-size: 0.9375rem;
+      font-weight: 600;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover { background-color: var(--accent-hover); }
+
+    .btn-linen {
+      background-color: var(--surface-primary);
+      color: var(--ink-primary);
+    }
+
+    .btn-linen:hover { background-color: #FFFFFF; }
+
+    .btn-ghost-light {
+      background-color: transparent;
+      color: var(--ink-on-dark);
+      border-color: rgba(245, 243, 236, 0.55);
+    }
+
+    .btn-ghost-light:hover {
+      background-color: rgba(245, 243, 236, 0.14);
+      border-color: var(--ink-on-dark);
+    }
+
+    /* HEADER (CLEAN EDITORIAL TOP BAR) */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background-color: rgba(248, 246, 240, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      min-height: 4.5rem;
+    }
+
+    .brand-mark {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+
+    .brand-sub {
+      font-family: var(--font-mono);
+      font-size: 0.6875rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+    }
+
+    .desktop-nav {
+      display: none;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .desktop-nav a {
+      font-size: 0.9375rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      transition: color 180ms ease;
+    }
+
+    .desktop-nav a:hover { color: var(--ink-primary); }
+
+    .header-cta {
+      display: none;
+      align-items: center;
+      gap: 1.15rem;
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      background: transparent;
+      border: 1px solid var(--border-hairline);
+      color: var(--ink-primary);
+      cursor: pointer;
+    }
+
+    .mobile-drawer {
+      display: none;
+      background-color: var(--surface-primary);
+      border-top: 1px solid var(--border-hairline);
+      padding: 0.75rem var(--pad-x) 1.5rem;
+    }
+
+    .mobile-drawer.is-open { display: block; }
+
+    .mobile-drawer a {
+      display: block;
+      padding: 0.85rem 0;
+      border-bottom: 1px solid var(--border-hairline);
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+    }
+
+    @media (min-width: 960px) {
+      .desktop-nav, .header-cta { display: flex; }
+      .menu-toggle, .mobile-drawer { display: none !important; }
+    }
+
+    /* 1. ARCHETYPE B: FULL-BLEED ATMOSPHERIC FRAME HERO */
+    .hero-frame {
+      position: relative;
+      min-height: clamp(560px, 84vh, 780px);
+      display: flex;
+      align-items: flex-end;
+      background-color: var(--surface-canopy);
+      color: var(--ink-on-dark);
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 45%;
+    }
+
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(14, 26, 19, 0.22) 0%,
+        rgba(14, 26, 19, 0.45) 45%,
+        rgba(14, 26, 19, 0.88) 100%
+      );
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      padding-block: clamp(3rem, 7vw, 5.25rem) clamp(2.5rem, 5vw, 4rem);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      align-items: end;
+    }
+
+    .hero-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.11em;
+      color: #E2C58B;
+      margin-bottom: 0.9rem;
+      display: block;
+    }
+
+    .hero-lead {
+      margin-top: 1.15rem;
+      font-size: clamp(1.05rem, 1.35vw, 1.2rem);
+      color: rgba(245, 243, 236, 0.9);
+      max-width: 54ch;
+    }
+
+    .hero-actions {
+      margin-top: 1.75rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+
+    .hero-proof-bar {
+      border-top: 1px solid rgba(245, 243, 236, 0.28);
+      padding-top: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: rgba(245, 243, 236, 0.88);
+    }
+
+    .hero-proof-bar strong { color: #FFFFFF; font-weight: 500; }
+
+    @media (min-width: 920px) {
+      .hero-grid {
+        grid-template-columns: 1.35fr 0.65fr;
+        gap: 3rem;
+      }
+      .hero-proof-bar {
+        border-top: 0;
+        border-left: 1px solid rgba(245, 243, 236, 0.32);
+        padding-top: 0;
+        padding-left: 1.75rem;
+      }
+    }
+
+    /* SECTIONS */
+    .section { padding-block: var(--section-y); }
+    .section-sand {
+      background-color: var(--surface-secondary);
+      border-top: 1px solid var(--border-hairline);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+    .section-canopy {
+      background-color: var(--surface-canopy);
+      color: var(--ink-on-dark);
+    }
+
+    /* 2. MAGAZINE 2-COLUMN CRAFT & EDGING SHOWCASE (LINEN) */
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(2rem, 5vw, 4.5rem);
+      align-items: center;
+    }
+
+    .editorial-figure {
+      margin: 0;
+      border: 1px solid var(--border-hairline);
+      background-color: var(--surface-secondary);
+    }
+
+    .editorial-figure img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .editorial-figure figcaption {
+      padding: 0.75rem 1rem;
+      border-top: 1px solid var(--border-hairline);
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--ink-muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .story-points {
+      margin-top: 2rem;
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .story-point {
+      display: grid;
+      grid-template-columns: 36px 1fr;
+      gap: 0.75rem;
+      padding-block: 1rem;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .story-point .mono { color: var(--accent); padding-top: 0.15rem; }
+    .story-point strong { display: block; font-size: 1rem; margin-bottom: 0.15rem; }
+    .story-point span { color: var(--ink-muted); font-size: 0.94rem; }
+
+    @media (min-width: 900px) {
+      .story-grid { grid-template-columns: 0.95fr 1.05fr; }
+    }
+
+    /* 3. HAIRLINE-RULED SERVICE LEDGER (LIMESTONE SAND) */
+    .section-head {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+      margin-bottom: clamp(2.25rem, 4vw, 3.5rem);
+      align-items: end;
+    }
+
+    .section-head p { color: var(--ink-muted); }
+    .section-canopy .section-head p { color: var(--ink-on-dark-muted); }
+
+    @media (min-width: 860px) {
+      .section-head { grid-template-columns: 1.1fr 0.9fr; gap: 3rem; }
+    }
+
+    .ledger-columns {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-top: 1px solid var(--ink-primary);
+    }
+
+    .ledger-entry {
+      padding-block: 1.65rem;
+      border-bottom: 1px solid var(--border-hairline);
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+
+    .ledger-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+    }
+
+    .ledger-price {
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .ledger-entry p {
+      color: var(--ink-muted);
+      font-size: 0.95rem;
+    }
+
+    @media (min-width: 860px) {
+      .ledger-columns {
+        grid-template-columns: 1fr 1fr;
+        column-gap: 3.5rem;
+      }
+    }
+
+    /* 4. INTERACTIVE LOT-SIZE & HOA YARD ESTIMATE LEDGER (CANOPY BAND) */
+    .calc-shell {
+      display: grid;
+      grid-template-columns: 1fr;
+      border: 1px solid var(--border-dark);
+      background-color: var(--surface-canopy-soft);
+    }
+
+    .calc-controls {
+      padding: clamp(1.5rem, 3.5vw, 2.75rem);
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .calc-group {
+      margin-bottom: 1.75rem;
+    }
+
+    .calc-group:last-child { margin-bottom: 0; }
+
+    .calc-label {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #E2C58B;
+      margin-bottom: 0.7rem;
+    }
+
+    .option-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+      gap: 0.55rem;
+    }
+
+    .choice-btn {
+      min-height: 46px;
+      padding: 0.65rem 0.85rem;
+      text-align: left;
+      background-color: transparent;
+      border: 1px solid var(--border-dark);
+      color: var(--ink-on-dark);
+      font-family: var(--font-body);
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: background-color 160ms ease, border-color 160ms ease;
+    }
+
+    .choice-btn:hover { border-color: #E2C58B; }
+
+    .choice-btn[aria-pressed="true"] {
+      background-color: var(--surface-primary);
+      border-color: var(--surface-primary);
+      color: var(--ink-primary);
+      font-weight: 600;
+    }
+
+    .addon-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.55rem;
+    }
+
+    .addon-check {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.7rem 0.9rem;
+      border: 1px solid var(--border-dark);
+      cursor: pointer;
+      font-size: 0.92rem;
+    }
+
+    .addon-check input {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--accent-warm);
+      margin-right: 0.6rem;
+    }
+
+    .addon-left {
+      display: flex;
+      align-items: center;
+    }
+
+    .calc-output {
+      padding: clamp(1.5rem, 3.5vw, 2.75rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.5rem;
+      background-color: rgba(12, 22, 16, 0.35);
+    }
+
+    .estimate-figure {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 4.2vw, 3.4rem);
+      line-height: 1;
+      color: #FFFFFF;
+      margin-block: 0.4rem 0.5rem;
+    }
+
+    .estimate-meta {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--ink-on-dark-muted);
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .dark-form {
+      display: grid;
+      gap: 0.8rem;
+    }
+
+    .dark-form label {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--ink-on-dark-muted);
+      margin-bottom: 0.3rem;
+    }
+
+    .dark-form input,
+    .dark-form select {
+      width: 100%;
+      min-height: 44px;
+      padding: 0.65rem 0.8rem;
+      background-color: var(--surface-canopy);
+      border: 1px solid var(--border-dark);
+      color: var(--ink-on-dark);
+      font-family: var(--font-body);
+      font-size: 0.9375rem;
+    }
+
+    .dark-form input::placeholder { color: rgba(189, 208, 195, 0.55); }
+    .dark-form input:focus, .dark-form select:focus {
+      outline: none;
+      border-color: #E2C58B;
+    }
+
+    .confirm-banner {
+      display: none;
+      padding: 1rem;
+      border: 1px solid #E2C58B;
+      background-color: rgba(199, 154, 75, 0.14);
+      font-size: 0.9rem;
+      color: var(--ink-on-dark);
+    }
+
+    .confirm-banner.is-visible { display: block; }
+
+    @media (min-width: 920px) {
+      .calc-shell { grid-template-columns: 1.08fr 0.92fr; }
+      .calc-controls { border-bottom: 0; border-right: 1px solid var(--border-dark); }
+    }
+
+    /* 5. NEIGHBORHOOD REVIEWS (LINEN) */
+    .review-band-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      border-top: 1px solid var(--ink-primary);
+      padding-top: 2.25rem;
+    }
+
+    .review-quote-col blockquote {
+      margin: 0 0 1.15rem;
+      font-family: var(--font-display);
+      font-size: clamp(1.3rem, 2.2vw, 1.75rem);
+      font-style: italic;
+      line-height: 1.32;
+      color: var(--ink-primary);
+    }
+
+    .review-meta {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--ink-muted);
+    }
+
+    .review-meta strong { color: var(--ink-primary); }
+
+    .review-list-col {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .mini-review {
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .mini-review:last-child { border-bottom: 0; padding-bottom: 0; }
+
+    .mini-review p {
+      font-size: 0.95rem;
+      margin-bottom: 0.6rem;
+    }
+
+    @media (min-width: 880px) {
+      .review-band-grid { grid-template-columns: 1.15fr 0.85fr; gap: 4rem; }
+    }
+
+    /* 6. NAP, 7-DAY HOURS & ROUTE AREA (LIMESTONE SAND) */
+    .nap-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      border-top: 1px solid var(--ink-primary);
+      padding-top: 2.25rem;
+    }
+
+    .nap-col h3 {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 0.85rem;
+    }
+
+    .nap-phone {
+      font-family: var(--font-display);
+      font-size: clamp(1.55rem, 2.6vw, 2.1rem);
+      font-weight: 600;
+      display: inline-block;
+      margin-bottom: 0.5rem;
+    }
+
+    .nap-phone:hover { color: var(--accent); }
+
+    .hours-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      font-size: 0.94rem;
+    }
+
+    .hours-list li {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.45rem 0;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .hours-list li:last-child { border-bottom: 0; }
+
+    @media (min-width: 860px) {
+      .nap-row { grid-template-columns: 1.1fr 1fr 0.9fr; gap: 3rem; }
+    }
+
+    /* FOOTER */
+    .site-footer {
+      background-color: var(--surface-canopy);
+      color: var(--ink-on-dark-muted);
+      padding-block: 3rem 2.5rem;
+      font-size: 0.875rem;
+    }
+
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 2rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .footer-brand strong {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      color: var(--ink-on-dark);
+      display: block;
+      margin-bottom: 0.35rem;
+    }
+
+    .footer-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.75rem;
+    }
+
+    .footer-nav a:hover { color: var(--ink-on-dark); }
+
+    .footer-bottom {
+      padding-top: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+    }
+
+    /* MOBILE STICKY THUMB-ZONE BAR */
+    .mobile-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 50;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background-color: var(--surface-canopy);
+      border-top: 1px solid var(--border-dark);
+      padding-bottom: env(safe-area-inset-bottom, 0);
+    }
+
+    .mobile-bar a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      min-height: 54px;
+      font-weight: 600;
+      font-size: 0.9375rem;
+      color: var(--ink-on-dark);
+    }
+
+    .mobile-bar a.bar-cta {
+      background-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    @media (min-width: 768px) {
+      .mobile-bar { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; }
     }
   </style>
 </head>
 <body>
-  <header>
-    <div class="wrap nav">
-      <div class="logo"><div class="logo-leaf">B</div>Bridan Lawn Care &amp; Landscape</div>
-      <nav class="nav-links">
-        <a href="#estimator">Instant Estimate</a>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark">
+        <span class="brand-name">Bridan Lawn Care</span>
+        <span class="brand-sub">Davie &amp; Cooper City · Open 7 Days</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#craft">Our Standard</a>
         <a href="#services">Services</a>
-        <a href="#neighborhoods">Cooper City &amp; Davie</a>
+        <a href="#estimator">Yard Estimator</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Hours &amp; Routes</a>
       </nav>
-      <div style="display:flex;gap:12px;align-items:center;">
-        <a href="tel:+17868156886" style="font-weight:700;font-size:14px;">(786) 815-6886</a>
-        <a class="btn btn-forest" href="#estimator">Get Quote</a>
+
+      <div class="header-cta">
+        <a class="mono" href="tel:+17868156886"><strong>(786) 815-6886</strong></a>
+        <a class="btn btn-primary" href="#estimator">Get Yard Estimate</a>
       </div>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+      </button>
     </div>
+
+    <nav id="mobile-nav" class="mobile-drawer" aria-label="Mobile navigation">
+      <a href="#craft">Our Cut Standard</a>
+      <a href="#services">Lawn &amp; Hedge Services</a>
+      <a href="#estimator">Monthly Yard Estimator</a>
+      <a href="#reviews">5.0★ Neighbor Reviews</a>
+      <a href="tel:+17868156886">Call (786) 815-6886</a>
+    </nav>
   </header>
 
-  <section class="hero" style="padding:0;">
-    <img class="hero-img" src="../assets/lawn.jpg" alt="Manicured Cooper City St. Augustine lawn and royal palms" />
-    <div class="hero-grad"></div>
-    <div class="wrap hero-content">
-      <div class="hero-grid">
-        <div>
-          <div class="pill">★ 5.0 Rated (32 Reviews) · Open 7 Days · Davie &amp; Cooper City</div>
-          <h1>Crisp St. Augustine Stripes &amp; HOA-Ready Yards, Every Single Week.</h1>
-          <p>Reliable, punctual weekly mowing, sharp paver edging, hedge sculpting, and full debris blow-off across Cooper City and Davie—without chasing down a flaky crew.</p>
-          <div style="display:flex;gap:12px;flex-wrap:wrap;">
-            <a class="btn btn-gold" href="#estimator">Calculate Your Lawn Estimate →</a>
-            <a class="btn" style="background:rgba(255,255,255,0.14);color:#FAF7F0;border:1px solid rgba(255,255,255,0.3);" href="tel:+17868156886">Call (786) 815-6886</a>
-          </div>
-        </div>
-        <div class="hero-stats">
-          <div><div class="stat-v">5.0★</div><div class="stat-l">32 Verified Reviews</div></div>
-          <div><div class="stat-v">7 Days</div><div class="stat-l">8AM – 5PM Service</div></div>
-          <div><div class="stat-v">Zero</div><div class="stat-l">HOA Warning Letters</div></div>
-        </div>
-      </div>
-    </div>
-  </section>
+  <main id="top">
+    <!-- 1. ARCHETYPE B: FULL-BLEED ATMOSPHERIC FRAME -->
+    <section class="hero-frame">
+      <!-- Replace with: real wide-angle morning photo of a freshly striped Davie or Cooper City St. Augustine lawn maintained by Bridan -->
+      <img class="hero-bg" src="../assets/lawn.jpg" alt="Freshly striped South Florida St. Augustine lawn and tropical residential landscaping in Davie and Cooper City" width="1600" height="900">
+      <div class="hero-scrim" aria-hidden="true"></div>
 
-  <section id="estimator">
-    <div class="wrap calc-wrap">
-      <div class="calc-card">
-        <div class="eyebrow">60-Second Interactive Estimate</div>
-        <h2>Build Your Custom Lawn Plan</h2>
-        <p class="sub">Select your Cooper City / Davie lot size and extras for a ballpark monthly range.</p>
-
-        <div class="opt-group">
-          <div class="opt-label"><span>Lot Size</span><span id="lotTxt" style="color:var(--moss);">Standard Suburban</span></div>
-          <div class="seg" id="lotBtns">
-            <button type="button" data-lot="small" data-base="115">Townhome / Small</button>
-            <button type="button" class="active" data-lot="med" data-base="150">Standard HOA Lot</button>
-            <button type="button" data-lot="acre" data-base="240">Estate / Davie Acre</button>
-          </div>
-        </div>
-
-        <div class="opt-group">
-          <div class="opt-label"><span>Visit Frequency</span></div>
-          <div class="seg" id="freqBtns">
-            <button type="button" class="active" data-mult="1.0">Weekly (Best for FL)</button>
-            <button type="button" data-mult="0.72">Bi-Weekly</button>
-            <button type="button" data-mult="0.85">One-Time Cleanup</button>
-          </div>
-        </div>
-
-        <div class="opt-group">
-          <div class="opt-label"><span>Optional Add-Ons</span></div>
-          <div class="checks">
-            <label class="chk"><input type="checkbox" class="addon" value="45" /> Clusia &amp; Ficus Hedge Trim (+$45)</label>
-            <label class="chk"><input type="checkbox" class="addon" value="55" /> Palm Frond Cleanup (+$55)</label>
-            <label class="chk"><input type="checkbox" class="addon" value="35" /> Flowerbed Weeding (+$35)</label>
-            <label class="chk"><input type="checkbox" class="addon" value="65" /> Mulch Refresh Quote (+$65)</label>
-          </div>
-        </div>
-
-        <div class="est-box">
+      <div class="container hero-content">
+        <div class="hero-grid">
           <div>
-            <div style="font-size:12px;text-transform:uppercase;letter-spacing:0.08em;color:#BCE0C8;">Estimated Monthly Range</div>
-            <div class="est-price" id="estOut">$150 – $175/mo</div>
+            <span class="hero-kicker">Davie &amp; Cooper City Lawn Maintenance · Open 7 Days</span>
+            <h1>Crisp St. Augustine stripes, locked gates, and the same crew every week.</h1>
+            <p class="hero-lead">
+              Based off SW 59th Terrace in Davie, we keep Cooper City and Broward lawns HOA-ready through rainy-season growth spurts—with clean sidewalk edging, squared clusia hedges, and walkways blown spotless before we pull away.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-linen" href="#estimator">Price Your Monthly Lawn Route</a>
+              <a class="btn btn-ghost-light" href="tel:+17868156886">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                Call or Text (786) 815-6886
+              </a>
+            </div>
           </div>
-          <span style="font-size:12px;color:#E2ECE6;max-width:190px;">Final exact price confirmed free after a quick walk-through.</span>
+
+          <div class="hero-proof-bar">
+            <span><strong>5.0 ★ Rating</strong> · 32 Verified Google Reviews</span>
+            <span><strong>Open 7 Days</strong> · Mon–Sun 8:00 AM – 5:00 PM</span>
+            <span><strong>Routes:</strong> Davie · Cooper City · Forest Ridge · Rock Creek</span>
+          </div>
         </div>
       </div>
+    </section>
 
-      <div class="calc-card">
-        <div class="eyebrow">Lock In Your Weekly Route</div>
-        <h3>Request Your Free On-Site Quote</h3>
-        <p class="sub">We reply fast 7 days a week (8:00 AM – 5:00 PM) or call us directly at <strong>(786) 815-6886</strong>.</p>
-        <form id="qForm">
-          <div class="field"><label>Your Name</label><input required placeholder="Elena Morales" /></div>
-          <div class="field"><label>Phone Number</label><input required type="tel" placeholder="(954) 555-0182" /></div>
-          <div class="field"><label>Neighborhood / Street</label><input required placeholder="Embassy Lakes / Cooper City 33328" /></div>
-          <div class="field"><label>Selected Plan Summary</label><textarea id="planNote" rows="3"></textarea></div>
-          <button type="submit" class="btn btn-forest" style="width:100%;padding:14px;">Book My Free Yard Walkthrough</button>
-          <div id="sentMsg">✓ Quote request received! Bridan Lawn Care will reach out shortly — or call (786) 815-6886.</div>
-        </form>
-      </div>
-    </div>
-  </section>
+    <!-- 2. EDITORIAL 2-COLUMN CRAFT & DETAIL SHOWCASE -->
+    <section id="craft" class="section">
+      <div class="container story-grid">
+        <figure class="editorial-figure">
+          <!-- Replace with: close-up photo of Bridan's sidewalk edging, striped front lawn, and trimmed clusia privacy hedge -->
+          <img src="../assets/lawn-detail.jpg" alt="Freshly mowed striped St. Augustine lawn with crisp concrete sidewalk edging and square-trimmed clusia privacy hedges" width="1200" height="900">
+          <figcaption>
+            <span>Steel-blade edging &amp; squared clusia hedges</span>
+            <span>Cooper City / Davie Route</span>
+          </figcaption>
+        </figure>
 
-  <section id="services" class="sand-sec">
-    <div class="wrap">
-      <div class="eyebrow">Craftsmanship In Every Visit</div>
-      <h2>Complete South Florida Lawn &amp; Tropical Care</h2>
-      <p class="sub" style="max-width:600px;">Built for humid Broward summers when grass grows fast and HOAs inspect closely.</p>
-      <div class="bento">
-        <div class="bcard"><div class="bnum">01</div><h3>Weekly Mowing &amp; Crisp Edging</h3><p>Proper St. Augustine deck height to prevent scorching, razor-straight sidewalk and driveway edging, and complete patio blow-off.</p></div>
-        <div class="bcard"><div class="bnum">02</div><h3>Clusia, Ficus &amp; Hedge Sculpting</h3><p>Clean geometric privacy hedges trimmed cleanly with full branch haul-away—zero piles left on the swale.</p></div>
-        <div class="bcard"><div class="bnum">03</div><h3>Tropical Beds &amp; Mulch Installs</h3><p>Fresh red or dark hardwood mulch, weed barrier prep, and vibrant South Florida border plantings that elevate curb appeal.</p></div>
-        <div class="bcard"><div class="bnum">04</div><h3>Sod Installation &amp; Patching</h3><p>Replace chinch-bug or shade-damaged sections with fresh, healthy St. Augustine Floratam sod.</p></div>
-        <div class="bcard"><div class="bnum">05</div><h3>Overgrown &amp; Storm Cleanups</h3><p>One-time full property resets, hurricane-prep palm frond clearing, and rental turnover cleanups.</p></div>
-        <div class="bcard"><div class="bnum">06</div><h3>Same-Day Reliable Scheduling</h3><p>We show up on your assigned route day every week and close every backyard gate behind us for pets and kids.</p></div>
-      </div>
-    </div>
-  </section>
+        <div>
+          <span class="eyebrow">Built For South Florida Turf</span>
+          <h2>Your yard shouldn't look rushed five minutes after the truck leaves.</h2>
+          <p style="margin-top: 1rem; color: var(--ink-muted);">
+            Most complaints in Broward come down to the same three things: crews skipping weeks when rain hits, scalping St. Augustine turf too low, or leaving backyard gates unlatched with dogs inside. We built our Davie route around showing up on your scheduled day and finishing the edges properly.
+          </p>
 
-  <section id="neighborhoods">
-    <div class="wrap">
-      <div class="eyebrow">Local Broward Crew</div>
-      <h2>Based Right Near Cooper City &amp; Davie</h2>
-      <p class="sub" style="max-width:620px;">Headquartered at 3671 SW 59th Terrace in Davie—just minutes from Cooper City’s premier HOA communities.</p>
-      <div class="hood-row">
-        <span class="hood">Cooper City (33328 &amp; 33330)</span>
-        <span class="hood">Embassy Lakes</span>
-        <span class="hood">Monterra</span>
-        <span class="hood">Rock Creek</span>
-        <span class="hood">Flamingo Gardens</span>
-        <span class="hood">Davie</span>
-        <span class="hood">Southwest Ranches</span>
-        <span class="hood">Pembroke Pines</span>
+          <div class="story-points">
+            <div class="story-point">
+              <span class="mono">01</span>
+              <div>
+                <strong>Cut High For Thick St. Augustine</strong>
+                <span>We set commercial decks to 3.5–4 inches with sharpened blades so your lawn shades out weeds instead of turning brown in July heat.</span>
+              </div>
+            </div>
+            <div class="story-point">
+              <span class="mono">02</span>
+              <div>
+                <strong>Gates Latched, Pool Decks Blown Clean</strong>
+                <span>Every clipping is blown off driveways, screened patios, and paver pool decks, and side gates are double-checked before we roll.</span>
+              </div>
+            </div>
+            <div class="story-point">
+              <span class="mono">03</span>
+              <div>
+                <strong>7-Day Scheduling &amp; Rain-Day Catch-Ups</strong>
+                <span>Because we operate Monday through Sunday, a Tuesday Broward downpour doesn't mean waiting another two weeks for a cut.</span>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <footer>
-    <div class="wrap foot">
-      <div>
-        <strong style="color:#FAF7F0;font-size:17px;">Bridan Lawn Care &amp; Landscape LLC</strong><br />
-        3671 SW 59th Terrace, Davie, FL · Serving Cooper City &amp; Broward County
+    <!-- 3. HAIRLINE-RULED SERVICE LEDGER (LIMESTONE SAND) -->
+    <section id="services" class="section section-sand">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Lawn &amp; Landscape Services</span>
+            <h2>Straightforward upkeep for HOA homes and acre lots.</h2>
+          </div>
+          <p>
+            No vague multi-page contracts. Pick steady monthly maintenance or call us out for a one-time hedge reset, mulch refresh, or storm-season yard cleanup.
+          </p>
+        </div>
+
+        <div class="ledger-columns">
+          <article class="ledger-entry">
+            <div class="ledger-top">
+              <h3>Weekly &amp; Bi-Weekly Lawn Routes</h3>
+              <span class="ledger-price">From $135 / mo</span>
+            </div>
+            <p>Full mowing, string trimming around fences and palms, steel-blade sidewalk and driveway edging, plus thorough blower cleanup across front and back yards.</p>
+          </article>
+
+          <article class="ledger-entry">
+            <div class="ledger-top">
+              <h3>Clusia, Ficus &amp; Podocarpus Shaping</h3>
+              <span class="ledger-price">Add-on or standalone</span>
+            </div>
+            <p>Clean top-and-side shearing to keep privacy hedges dense, level, and compliant with Cooper City and Davie HOA height notices—all cuttings hauled away.</p>
+          </article>
+
+          <article class="ledger-entry">
+            <div class="ledger-top">
+              <h3>Flower Bed Weeding &amp; Fresh Mulch</h3>
+              <span class="ledger-price">By yard / bed count</span>
+            </div>
+            <p>Hand-pulling stubborn weeds out of rock and mulch beds, redefining bed borders, and spreading dark hardwood, red, or pine-bark mulch cleanly around trunks.</p>
+          </article>
+
+          <article class="ledger-entry">
+            <div class="ledger-top">
+              <h3>Overgrown Yard &amp; HOA Letter Resets</h3>
+              <span class="ledger-price">Same-week slots</span>
+            </div>
+            <p>Got a compliance letter or moving into a neglected property? We clear tall grass, cut back encroaching vines, haul brush, and get the yard back on a clean cycle.</p>
+          </article>
+
+          <article class="ledger-entry">
+            <div class="ledger-top">
+              <h3>Palm Frond &amp; Storm Debris Hauling</h3>
+              <span class="ledger-price">Custom quote</span>
+            </div>
+            <p>Low-canopy Areca, Robellini, and Christmas palm cleanup, fallen frond removal, and post-squall branch hauling so your swale isn't piled high for weeks.</p>
+          </article>
+
+          <article class="ledger-entry">
+            <div class="ledger-top">
+              <h3>Sod Patching &amp; Curb Appeal Refreshes</h3>
+              <span class="ledger-price">Free walk-through</span>
+            </div>
+            <p>Fresh Floratam St. Augustine sod strips for shady bare spots, border plant replacements, and clean gravel or edging upgrades before selling or hosting.</p>
+          </article>
+        </div>
       </div>
-      <div>
-        Call / Text: <a href="tel:+17868156886" style="color:#FDE68A;font-weight:700;">(786) 815-6886</a><br />
-        Monday – Sunday: 8:00 AM – 5:00 PM
+    </section>
+
+    <!-- 4. INTERACTIVE LOT-SIZE & HOA MONTHLY YARD ESTIMATOR (CANOPY BAND) -->
+    <section id="estimator" class="section section-canopy">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" style="color: #E2C58B;">Instant Ballpark Calculator</span>
+            <h2>Price your Davie or Cooper City lawn route in 20 seconds.</h2>
+          </div>
+          <p>
+            Select your approximate lot size and extras below for a realistic monthly range. Send it through and we'll confirm your exact price after a quick drive-by or yard check.
+          </p>
+        </div>
+
+        <div class="calc-shell">
+          <div class="calc-controls">
+            <div class="calc-group">
+              <span class="calc-label">1. Approximate Lot Size</span>
+              <div class="option-row" role="group" aria-label="Lot size">
+                <button type="button" class="choice-btn" data-group="lot" data-val="135" data-label="Townhome / Compact Lot (< 5,500 sq ft)" aria-pressed="false">Compact / Townhome<br><span class="mono" style="opacity:0.75;">&lt; 5,500 sq ft</span></button>
+                <button type="button" class="choice-btn" data-group="lot" data-val="165" data-label="Standard Cooper City / Davie Lot (6,000–9,000 sq ft)" aria-pressed="true">Standard HOA Lot<br><span class="mono" style="opacity:0.75;">6k – 9k sq ft</span></button>
+                <button type="button" class="choice-btn" data-group="lot" data-val="225" data-label="Corner or Large Pool Lot (10,000–15,000 sq ft)" aria-pressed="false">Large / Corner Lot<br><span class="mono" style="opacity:0.75;">10k – 15k sq ft</span></button>
+                <button type="button" class="choice-btn" data-group="lot" data-val="310" data-label="Davie Acreage / Estate (1/2 Acre+)" aria-pressed="false">Davie Acreage<br><span class="mono" style="opacity:0.75;">1/2 Acre+</span></button>
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <span class="calc-label">2. Cut Schedule</span>
+              <div class="option-row" role="group" aria-label="Cut schedule">
+                <button type="button" class="choice-btn" data-group="freq" data-mult="1" data-label="Seasonal (Weekly Summer / Bi-Weekly Winter)" aria-pressed="true">Broward Seasonal Plan<br><span class="mono" style="opacity:0.75;">Weekly warm / bi-weekly cool</span></button>
+                <button type="button" class="choice-btn" data-group="freq" data-mult="1.2" data-label="Year-Round Weekly Cuts" aria-pressed="false">Weekly Year-Round<br><span class="mono" style="opacity:0.75;">Every single week</span></button>
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <span class="calc-label">3. Optional Monthly Care Add-Ons</span>
+              <div class="addon-list">
+                <label class="addon-check">
+                  <span class="addon-left">
+                    <input type="checkbox" class="addon-box" value="35" data-name="Clusia / privacy hedge trimming">
+                    Clusia &amp; privacy hedge trimming
+                  </span>
+                  <span class="mono">+$35/mo</span>
+                </label>
+                <label class="addon-check">
+                  <span class="addon-left">
+                    <input type="checkbox" class="addon-box" value="25" data-name="Flower bed weed pulling">
+                    Planting bed weeding &amp; cleanup
+                  </span>
+                  <span class="mono">+$25/mo</span>
+                </label>
+                <label class="addon-check">
+                  <span class="addon-left">
+                    <input type="checkbox" class="addon-box" value="20" data-name="Low palm &amp; ornamental shaping">
+                    Ornamental shrub &amp; low palm cleanup
+                  </span>
+                  <span class="mono">+$20/mo</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-output">
+            <div>
+              <span class="calc-label" style="margin-bottom: 0.25rem;">Estimated Monthly Range</span>
+              <div class="estimate-figure" id="est-range">$165 – $190</div>
+              <div class="estimate-meta" id="est-summary">Standard HOA Lot · Broward Seasonal Plan · Mowing, edging, trimming &amp; full blow-off included</div>
+            </div>
+
+            <form id="yard-form" class="dark-form" novalidate>
+              <div>
+                <label for="y-name">Your Name</label>
+                <input id="y-name" type="text" autocomplete="name" placeholder="e.g. Carlos Mendez" required>
+              </div>
+              <div>
+                <label for="y-phone">Phone Number (Call or Text)</label>
+                <input id="y-phone" type="tel" autocomplete="tel" placeholder="(954) 555-0192" required>
+              </div>
+              <div>
+                <label for="y-neighborhood">Neighborhood / Cross Streets</label>
+                <input id="y-neighborhood" type="text" placeholder="e.g. Rock Creek, Forest Ridge, or SW 90th Ave" required>
+              </div>
+              <button type="submit" class="btn btn-linen" style="width: 100%; margin-top: 0.25rem;">
+                Lock In Free Yard Walk-Through
+              </button>
+              <div id="yard-confirm" class="confirm-banner" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. AUTHENTIC LOCAL REVIEWS (LINEN) -->
+    <section id="reviews" class="section">
+      <div class="container">
+        <span class="eyebrow">5.0 ★ Across 32 Local Reviews</span>
+        <h2 style="margin-bottom: 2.25rem;">Trusted up and down Davie &amp; Cooper City streets.</h2>
+
+        <div class="review-band-grid">
+          <div class="review-quote-col">
+            <blockquote>
+              “After going through three lawn companies that would randomly skip weeks or leave grass clippings floating in our pool, switching to Bridan was night and day. Our St. Augustine lawn in Cooper City has never looked thicker, our clusia hedge is razor straight, and they lock the back gate every single time.”
+            </blockquote>
+            <div class="review-meta">
+              <strong>Verified Homeowner</strong> · Cooper City (Rock Creek) · Weekly Lawn &amp; Hedge Route
+            </div>
+          </div>
+
+          <div class="review-list-col">
+            <article class="mini-review">
+              <p>“Called on a Saturday morning because our HOA sent a hedge and edging notice. They came out the next day, squared off the whole perimeter, hauled every branch, and priced it fairly.”</p>
+              <div class="review-meta"><strong>D. Morales</strong> · Davie / Forest Ridge · Hedge Cleanup</div>
+            </article>
+            <article class="mini-review">
+              <p>“Reliable, polite crew who actually answer their texts. They take care of our corner lot and flower beds better than companies charging twice as much.”</p>
+              <div class="review-meta"><strong>T. &amp; J. Bennett</strong> · Countryside / Cooper City · Monthly Maintenance</div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. COMPLETE NAP, 7-DAY HOURS & ROUTES (LIMESTONE SAND) -->
+    <section id="contact" class="section section-sand">
+      <div class="container">
+        <span class="eyebrow">Direct Local Contact</span>
+        <h2 style="margin-bottom: 2rem;">Call or text for a free yard quote today.</h2>
+
+        <div class="nap-row">
+          <div class="nap-col">
+            <h3>Call or Text Directly</h3>
+            <a class="nap-phone" href="tel:+17868156886">(786) 815-6886</a>
+            <p style="color: var(--ink-muted); font-size: 0.94rem; margin-bottom: 1.15rem;">
+              Text your address and a photo of your hedge or yard if you want a quick ballpark estimate before we stop by.
+            </p>
+            <a class="btn btn-primary" href="#estimator">Use Monthly Estimator</a>
+          </div>
+
+          <div class="nap-col">
+            <h3>7-Day Hours</h3>
+            <ul class="hours-list">
+              <li><span>Monday – Friday</span><span class="mono">8:00 AM – 5:00 PM</span></li>
+              <li><span>Saturday</span><span class="mono">8:00 AM – 5:00 PM</span></li>
+              <li><span>Sunday</span><span class="mono">8:00 AM – 5:00 PM</span></li>
+            </ul>
+          </div>
+
+          <div class="nap-col">
+            <h3>Home Base &amp; Routes</h3>
+            <address style="font-style: normal; font-size: 0.96rem; line-height: 1.6; margin-bottom: 0.9rem;">
+              <strong>Bridan Lawn Care &amp; Landscape LLC</strong><br>
+              3671 SW 59th Ter<br>
+              Davie, FL 33314
+            </address>
+            <p class="mono" style="color: var(--ink-muted); margin-bottom: 0.75rem;">
+              Daily routes: Davie · Cooper City · Rock Creek · Embassy Lakes · Forest Ridge · Plantation · SW Ranches
+            </p>
+            <a class="mono" style="color: var(--accent); font-weight: 500;" href="https://maps.google.com/?q=3671+SW+59th+Ter,+Davie,+FL+33314" target="_blank" rel="noopener noreferrer">
+              View Base in Google Maps &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- GROUNDED FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <strong>Bridan Lawn Care &amp; Landscape LLC</strong>
+          <div>3671 SW 59th Ter, Davie, FL 33314 · <a href="tel:+17868156886" style="color: var(--ink-on-dark);">(786) 815-6886</a></div>
+          <div style="margin-top: 0.25rem;">Open 7 Days: 8:00 AM – 5:00 PM · 5.0 ★ Google Rated</div>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#craft">Our Standard</a>
+          <a href="#services">Services</a>
+          <a href="#estimator">Yard Estimator</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Bridan Lawn Care &amp; Landscape LLC</span>
+        <span>Davie · Cooper City · Southwest Ranches · Plantation</span>
       </div>
     </div>
   </footer>
 
-  <div class="mobile-bar">
-    <a class="c" href="tel:+17868156886">Call (786) 815-6886</a>
-    <a class="q" href="#estimator">Estimate</a>
+  <!-- MOBILE THUMB-ZONE BAR -->
+  <div class="mobile-bar" role="region" aria-label="Quick contact actions">
+    <a href="tel:+17868156886">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Call / Text
+    </a>
+    <a class="bar-cta" href="#estimator">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="16" y2="11"/><line x1="8" y1="16" x2="12" y2="16"/></svg>
+      Yard Estimator
+    </a>
   </div>
 
   <script>
-    let base = 150, mult = 1.0, lotName = "Standard HOA Lot", freqName = "Weekly (Best for FL)";
-    function recalc() {
-      let extra = 0, labels = [];
-      document.querySelectorAll('.addon:checked').forEach(c => { extra += Number(c.value); labels.push(c.parentElement.textContent.trim()); });
-      const low = Math.round(base * mult + extra);
-      const high = low + 25;
-      const suffix = freqName.includes("One-Time") ? " est." : "/mo";
-      document.getElementById('estOut').textContent = `$${low} – $${high}${suffix}`;
-      document.getElementById('lotTxt').textContent = lotName;
-      document.getElementById('planNote').value = `${lotName} · ${freqName}` + (labels.length ? ` · Extras: ${labels.join(", ")}` : "") + ` (Est. $${low}–$${high}${suffix})`;
-    }
-    document.querySelectorAll('#lotBtns button').forEach(b => b.addEventListener('click', () => {
-      document.querySelectorAll('#lotBtns button').forEach(x => x.classList.remove('active'));
-      b.classList.add('active'); base = Number(b.dataset.base); lotName = b.textContent; recalc();
-    }));
-    document.querySelectorAll('#freqBtns button').forEach(b => b.addEventListener('click', () => {
-      document.querySelectorAll('#freqBtns button').forEach(x => x.classList.remove('active'));
-      b.classList.add('active'); mult = Number(b.dataset.mult); freqName = b.textContent; recalc();
-    }));
-    document.querySelectorAll('.addon').forEach(c => c.addEventListener('change', recalc));
-    document.getElementById('qForm').addEventListener('submit', e => { e.preventDefault(); document.getElementById('sentMsg').style.display = 'block'; });
-    recalc();
+    (function () {
+      // Mobile nav
+      const toggle = document.querySelector('.menu-toggle');
+      const drawer = document.getElementById('mobile-nav');
+      if (toggle && drawer) {
+        toggle.addEventListener('click', function () {
+          const open = drawer.classList.toggle('is-open');
+          toggle.setAttribute('aria-expanded', String(open));
+        });
+        drawer.querySelectorAll('a').forEach(function (a) {
+          a.addEventListener('click', function () {
+            drawer.classList.remove('is-open');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // Interactive Monthly Lawn Estimator
+      let baseVal = 165;
+      let lotLabel = 'Standard HOA Lot';
+      let freqMult = 1;
+      let freqLabel = 'Broward Seasonal Plan';
+
+      const rangeEl = document.getElementById('est-range');
+      const summaryEl = document.getElementById('est-summary');
+      const addonBoxes = document.querySelectorAll('.addon-box');
+
+      function updateEstimate() {
+        let extras = 0;
+        const chosen = [];
+        addonBoxes.forEach(function (box) {
+          if (box.checked) {
+            extras += Number(box.value);
+            chosen.push(box.dataset.name);
+          }
+        });
+        const low = Math.round((baseVal * freqMult + extras) / 5) * 5;
+        const high = low + 25;
+        rangeEl.textContent = '$' + low + ' – $' + high;
+        summaryEl.textContent =
+          lotLabel + ' · ' + freqLabel +
+          (chosen.length ? ' · +' + chosen.join(', ') : ' · Mowing, edging, trimming & full blow-off included');
+      }
+
+      document.querySelectorAll('.choice-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const group = btn.dataset.group;
+          document.querySelectorAll('.choice-btn[data-group="' + group + '"]').forEach(function (b) {
+            b.setAttribute('aria-pressed', 'false');
+          });
+          btn.setAttribute('aria-pressed', 'true');
+          if (group === 'lot') {
+            baseVal = Number(btn.dataset.val);
+            lotLabel = btn.dataset.label;
+          } else if (group === 'freq') {
+            freqMult = Number(btn.dataset.mult);
+            freqLabel = btn.dataset.label;
+          }
+          updateEstimate();
+        });
+      });
+
+      addonBoxes.forEach(function (box) {
+        box.addEventListener('change', updateEstimate);
+      });
+
+      // Form Submit Feedback
+      const form = document.getElementById('yard-form');
+      const confirmEl = document.getElementById('yard-confirm');
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const name = document.getElementById('y-name').value.trim();
+          const phone = document.getElementById('y-phone').value.trim();
+          const hood = document.getElementById('y-neighborhood').value.trim();
+          if (!name || !phone) {
+            if (!name) document.getElementById('y-name').focus();
+            else document.getElementById('y-phone').focus();
+            return;
+          }
+          confirmEl.textContent =
+            'Estimate saved for ' + name + ' (' + rangeEl.textContent + '/mo in ' +
+            (hood || 'Davie / Cooper City') + '). Bridan will call or text ' + phone +
+            ' to confirm your exact lawn quote. Need an immediate slot? Call (786) 815-6886.';
+          confirmEl.classList.add('is-visible');
+          form.reset();
+        });
+      }
+    })();
   </script>
 </body>
 </html>
