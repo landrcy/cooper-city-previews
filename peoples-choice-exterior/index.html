@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>People’s Choice Pressure Cleaning &amp; Painting — A+ BBB Since 2004</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --marine: #0A3452;
+      --terra: #C85A32;
+      --bg: #FFFFFF;
+      --soft: #F4F7FA;
+      --ink: #0F1F2E;
+      --muted: #526577;
+      --border: #DCE4EC;
+    }
+    body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; padding-bottom: 72px; }
+    h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; letter-spacing: -0.025em; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 22px; }
+
+    .ribbon { background: var(--marine); color: #E2EEF8; font-size: 12px; font-weight: 700; padding: 9px 0; text-align: center; }
+    header { border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 40; background: rgba(255,255,255,0.96); backdrop-filter: blur(8px); }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; }
+    .brand { font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 18px; color: var(--marine); }
+    .brand span { color: var(--terra); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 22px; border-radius: 8px; font-weight: 700; font-size: 14px; border: none; cursor: pointer; }
+    .btn-terra { background: var(--terra); color: #FFFFFF; }
+    .btn-marine { background: var(--marine); color: #FFFFFF; }
+
+    /* Showcase Hero */
+    .hero { padding: 48px 0 64px; background: linear-gradient(180deg, var(--soft) 0%, #FFFFFF 100%); }
+    .hero-wrap { display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 36px; align-items: center; }
+    .badge { display: inline-block; padding: 6px 12px; border-radius: 6px; background: #FDECE6; color: var(--terra); font-size: 12px; font-weight: 800; margin-bottom: 14px; }
+    .hero h1 { font-size: clamp(32px, 4.3vw, 48px); line-height: 1.08; color: var(--marine); margin-bottom: 14px; }
+    .hero p { font-size: 16px; color: var(--muted); margin-bottom: 24px; }
+    .showcase { border-radius: 16px; overflow: hidden; box-shadow: 0 26px 65px rgba(10,52,82,0.16); border: 1px solid var(--border); }
+    .showcase img { width: 100%; height: 400px; object-fit: cover; display: block; }
+    .showcase-cap { background: var(--marine); color: #FFFFFF; padding: 14px 18px; display: flex; justify-content: space-between; font-size: 12px; font-weight: 700; }
+
+    /* Residential vs Commercial Switcher */
+    section { padding: 72px 0; }
+    .switch-head { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 20px; margin-bottom: 32px; }
+    .seg { display: inline-flex; background: var(--soft); padding: 5px; border-radius: 10px; border: 1px solid var(--border); }
+    .seg button { padding: 11px 20px; border-radius: 7px; border: none; background: transparent; font-weight: 700; font-size: 14px; cursor: pointer; color: var(--muted); font-family: inherit; }
+    .seg button.active { background: var(--marine); color: #FFFFFF; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .card { border: 1px solid var(--border); border-radius: 14px; padding: 26px; background: #FFFFFF; }
+    .card h3 { font-size: 18px; color: var(--marine); margin-bottom: 8px; }
+    .card p { font-size: 14px; color: var(--muted); }
+
+    /* Quote Section */
+    .quote-sec { background: var(--soft); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .q-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center; }
+    .q-form { background: #FFFFFF; border: 1px solid var(--border); border-radius: 16px; padding: 30px; }
+    .q-form input, .q-form select { width: 100%; padding: 12px; border-radius: 8px; border: 1px solid var(--border); margin-bottom: 12px; font-family: inherit; font-size: 14px; }
+    #pcOk { display: none; margin-top: 10px; padding: 12px; border-radius: 8px; background: #DCFCE7; color: #166534; font-weight: 700; font-size: 13px; }
+
+    footer { background: var(--marine); color: #CFE0EE; padding: 40px 0; font-size: 14px; }
+    .mobile-bar { display: none; position: fixed; bottom: 0; left: 0; right: 0; background: var(--marine); padding: 10px 14px; gap: 10px; z-index: 50; }
+    .mobile-bar a { flex: 1; text-align: center; padding: 12px; border-radius: 8px; font-weight: 700; font-size: 14px; }
+    .mobile-bar .c { background: #FFFFFF; color: var(--marine); }
+    .mobile-bar .q { background: var(--terra); color: #FFFFFF; }
+
+    @media (max-width: 860px) {
+      .hero-wrap, .cards, .q-grid { grid-template-columns: 1fr; }
+      .showcase img { height: 260px; }
+      .mobile-bar { display: flex; }
+    }
+  </style>
+</head>
+<body>
+  <div class="ribbon">A+ BBB ACCREDITED SINCE 2004 (22+ YEARS) · FULLY LICENSED &amp; INSURED · TOWN OF DAVIE MUNICIPAL CONTRACTOR</div>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">People’s Choice <span>Exterior &amp; Painting</span></div>
+      <div style="display:flex;gap:14px;align-items:center;">
+        <a href="tel:+19544458033" style="font-weight:700;font-size:14px;color:var(--marine);">(954) 445-8033</a>
+        <a class="btn btn-terra" href="#quote">Free Estimate</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap hero-wrap">
+      <div>
+        <div class="badge">Davie &amp; Cooper City · Est. 2004</div>
+        <h1>Spotless Barrel-Tile Roofs, Sealed Pavers &amp; Exterior Painting.</h1>
+        <p>From Cooper City HOA roof &amp; driveway restorations to multi-story commercial buildings and municipal contracts, People’s Choice brings 22+ years of fully insured South Florida craftsmanship.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;">
+          <a class="btn btn-terra" href="#quote">Get Your Free Written Bid →</a>
+          <a class="btn btn-marine" href="tel:+19544458033">Call (954) 445-8033</a>
+        </div>
+      </div>
+      <div class="showcase">
+        <img src="../assets/exterior.jpg" alt="Spotless South Florida barrel-tile roof and wet-look sealed travertine circular driveway" />
+        <div class="showcase-cap">
+          <span>Roof Soft-Wash · Paver Sealing · Exterior Painting</span>
+          <span>A+ BBB Rated</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="switch-head">
+        <div>
+          <h2 style="font-size:34px;color:var(--marine);">Residential &amp; Commercial Specialists</h2>
+          <p style="color:var(--muted);font-size:15px;">Switch views to see packages tailored for homeowners or property managers.</p>
+        </div>
+        <div class="seg">
+          <button type="button" class="active" id="bRes" onclick="setTrack('res')">Residential &amp; HOAs</button>
+          <button type="button" id="bCom" onclick="setTrack('com')">Commercial &amp; Municipal</button>
+        </div>
+      </div>
+
+      <div class="cards" id="tRes">
+        <div class="card"><h3>Tile &amp; Shingle Roof Soft-Wash</h3><p>Eliminate black South Florida algae streaks gently without cracking barrel tiles or stripping shingle granules—HOA notice ready.</p></div>
+        <div class="card"><h3>Driveway &amp; Pool Deck Sealing</h3><p>Deep surface cleaning, joint re-sanding, and premium wet-look or matte sealer to protect travertine &amp; brick pavers.</p></div>
+        <div class="card"><h3>Residential Exterior &amp; Interior Painting</h3><p>Premium UV-resistant South Florida stucco coatings, elastomeric waterproofing, caulking, and neat interior repaints.</p></div>
+      </div>
+
+      <div class="cards" id="tCom" style="display:none;">
+        <div class="card"><h3>Shopping Centers &amp; Plazas</h3><p>Scheduled off-hours sidewalk, awning, storefront, and loading-zone cleaning for Broward retail centers &amp; banks.</p></div>
+        <div class="card"><h3>Commercial Exterior Painting</h3><p>Full-spec stucco repair, specialty caulking, and weatherproof coatings for medical centers, churches, and offices.</p></div>
+        <div class="card"><h3>Licensed, Certified &amp; High-Limit Insured</h3><p>Trusted by municipalities including the Town of Davie—full COI &amp; workers’ comp documentation ready for property managers.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="quote" class="quote-sec">
+    <div class="wrap q-grid">
+      <div>
+        <h2 style="font-size:34px;color:var(--marine);margin-bottom:12px;">22 Years Without Cutting Corners.</h2>
+        <p style="color:var(--muted);font-size:15px;margin-bottom:16px;">Many exterior washers aren’t properly insured or licensed for roof and commercial work. People’s Choice Pressure Cleaning &amp; Painting is fully licensed, certified, and A+ BBB Accredited since 2004.</p>
+        <p style="font-weight:700;color:var(--marine);">📍 4341 SW 73rd Terrace, Davie, FL 33314<br/>📞 Direct Office: (954) 445-8033</p>
+      </div>
+      <div class="q-form">
+        <h3 style="font-size:22px;color:var(--marine);margin-bottom:14px;">Request a Free Property Estimate</h3>
+        <form id="pcForm">
+          <input required placeholder="Your Name / Company" />
+          <input required type="tel" placeholder="Phone Number" />
+          <select>
+            <option>Residential Roof Soft-Wash &amp; Driveway</option>
+            <option>Paver Cleaning &amp; Sealing</option>
+            <option>Exterior / Interior House Painting</option>
+            <option>Commercial / HOA Pressure Cleaning or Painting</option>
+          </select>
+          <input required placeholder="Cooper City / Davie Property Address" />
+          <button type="submit" class="btn btn-terra" style="width:100%;padding:14px;">Get My Free Written Quote</button>
+          <div id="pcOk">✓ Estimate request received! Call (954) 445-8033 for immediate scheduling.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;">
+      <div><strong style="color:#FFFFFF;">People’s Choice Pressure Cleaning, Inc.</strong> · 4341 SW 73rd Ter, Davie, FL 33314</div>
+      <div>Call: <a href="tel:+19544458033" style="color:#FDBA74;font-weight:700;">(954) 445-8033</a> · A+ BBB Accredited Since 2004</div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a class="c" href="tel:+19544458033">Call (954) 445-8033</a>
+    <a class="q" href="#quote">Free Bid</a>
+  </div>
+
+  <script>
+    function setTrack(t) {
+      document.getElementById('tRes').style.display = t === 'res' ? 'grid' : 'none';
+      document.getElementById('tCom').style.display = t === 'com' ? 'grid' : 'none';
+      document.getElementById('bRes').classList.toggle('active', t === 'res');
+      document.getElementById('bCom').classList.toggle('active', t === 'com');
+    }
+    document.getElementById('pcForm').addEventListener('submit', e => { e.preventDefault(); document.getElementById('pcOk').style.display = 'block'; });
+  </script>
+</body>
+</html>

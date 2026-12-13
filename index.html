@@ -3,24 +3,70 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Cooper City Local Web Previews</title>
+  <title>Cooper City &amp; Davie Web Previews — Local Business Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #0F172A; color: #F8FAFC; display: grid; place-items: center; min-height: 100vh; margin: 0; padding: 24px; }
-    .box { max-width: 560px; width: 100%; background: #1E293B; border: 1px solid #334155; border-radius: 16px; padding: 32px; }
-    h1 { font-size: 22px; margin: 0 0 8px; }
-    p { color: #94A3B8; font-size: 14px; margin: 0 0 22px; }
-    a { display: block; padding: 14px 16px; margin-bottom: 12px; border-radius: 10px; background: #0F172A; border: 1px solid #334155; color: #F8FAFC; text-decoration: none; font-weight: 700; font-size: 15px; }
-    a:hover { border-color: #FBBF24; color: #FBBF24; }
-    span { display: block; font-size: 12px; font-weight: 400; color: #94A3B8; margin-top: 3px; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; background: #0B1117; color: #F1F5F9; padding: 48px 20px 72px; line-height: 1.5; }
+    .wrap { max-width: 1180px; margin: 0 auto; }
+    header { text-align: center; max-width: 680px; margin: 0 auto 44px; }
+    .kicker { font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #FBBF24; margin-bottom: 10px; }
+    h1 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: clamp(28px, 4vw, 42px); margin-bottom: 10px; }
+    header p { color: #94A3B8; font-size: 15px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 20px; }
+    a.card { display: flex; flex-direction: column; background: #141C24; border: 1px solid #24303D; border-radius: 16px; overflow: hidden; text-decoration: none; color: inherit; transition: 0.2s ease; }
+    a.card:hover { transform: translateY(-4px); border-color: #FBBF24; }
+    .card img { width: 100%; height: 170px; object-fit: cover; display: block; }
+    .body { padding: 18px; display: flex; flex-direction: column; flex: 1; }
+    .tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #FBBF24; margin-bottom: 6px; }
+    .card h2 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 17px; margin-bottom: 6px; }
+    .card p { font-size: 13px; color: #94A3B8; flex: 1; margin-bottom: 14px; }
+    .open { font-size: 13px; font-weight: 700; color: #38BDF8; }
   </style>
 </head>
 <body>
-  <div class="box">
-    <h1>Cooper City &amp; Davie Website Previews</h1>
-    <p>Mobile-ready custom website previews built locally for Broward County service businesses.</p>
-    <a href="./bridan-lawn-care/">Bridan Lawn Care &amp; Landscape LLC →<span>Cooper City &amp; Davie · Lawn Care &amp; Landscaping</span></a>
-    <a href="./herndon-pool-repairs/">Herndon Pool Repairs &amp; More, Inc. →<span>Cooper City &amp; West Broward · Pool Heater &amp; Equipment Repair</span></a>
-    <a href="./davie-plumbing-supply/">Davie Plumbing &amp; Supply →<span>5911 S University Dr, Davie · Plumbing &amp; Supply Since 2003</span></a>
+  <div class="wrap">
+    <header>
+      <div class="kicker">Cooper City &amp; Davie, Florida · Custom Local Design</div>
+      <h1>Bespoke Local Business Website Previews</h1>
+      <p>Fast, mobile-first websites with custom interactive calculators, diagnostic tools, and zero monthly agency bloat—designed locally in Cooper City.</p>
+    </header>
+    <div class="grid">
+      <a class="card" href="./bridan-lawn-care/">
+        <img src="./assets/lawn.jpg" alt="Bridan Lawn Care" />
+        <div class="body"><div class="tag">Lawn &amp; Landscape · 5.0★</div><h2>Bridan Lawn Care &amp; Landscape</h2><p>Organic editorial layout with an interactive monthly lot-size &amp; HOA yard estimator.</p><span class="open">Open Live Preview →</span></div>
+      </a>
+      <a class="card" href="./herndon-pool-repairs/">
+        <img src="./assets/pool.jpg" alt="Herndon Pool Repairs" />
+        <div class="body"><div class="tag">Pool Equipment · 4.6★</div><h2>Herndon Pool Repairs &amp; More</h2><p>Resort split-hero layout with a 30-second interactive pool heater &amp; pump troubleshooter.</p><span class="open">Open Live Preview →</span></div>
+      </a>
+      <a class="card" href="./davie-plumbing-supply/">
+        <img src="./assets/plumbing.jpg" alt="Davie Plumbing & Supply" />
+        <div class="body"><div class="tag">Plumbing &amp; Parts · Est. 2003</div><h2>Davie Plumbing &amp; Supply</h2><p>Heritage craftsman design with dual Licensed Plumber vs. Walk-In Parts Counter switcher.</p><span class="open">Open Live Preview →</span></div>
+      </a>
+      <a class="card" href="./fleming-brothers-ac/">
+        <img src="./assets/hvac.jpg" alt="Fleming Brothers AC" />
+        <div class="body"><div class="tag">Cooper City HVAC · 5.0★ (149)</div><h2>Fleming Brothers Services Inc.</h2><p>Precision cool-air architecture with an interactive AC emergency triage &amp; dispatch flow.</p><span class="open">Open Live Preview →</span></div>
+      </a>
+      <a class="card" href="./michelle-marie-salon/">
+        <img src="./assets/salon.jpg" alt="Michelle Marie Salon" />
+        <div class="body"><div class="tag">Boutique Salon · 4.9★</div><h2>Michelle Marie Salon</h2><p>Editorial magazine aesthetic with filterable cut, color &amp; smoothing menu + chair booking.</p><span class="open">Open Live Preview →</span></div>
+      </a>
+      <a class="card" href="./garden-services-davie/">
+        <img src="./assets/garden.jpg" alt="Garden Services" />
+        <div class="body"><div class="tag">Irrigation &amp; Gardens · 4.7★ (74)</div><h2>Garden Services</h2><p>Botanical estate layout with floating rating metrics and interactive yard-scope planner.</p><span class="open">Open Live Preview →</span></div>
+      </a>
+      <a class="card" href="./new-age-property-maintenance/">
+        <img src="./assets/trees.jpg" alt="New Age Property Maintenance" />
+        <div class="body"><div class="tag">24/7 Arborist · 4.9★ (94)</div><h2>New Age Property Maintenance</h2><p>High-contrast dark arborist showcase with mango/palm scope slider &amp; 24/7 storm CTA.</p><span class="open">Open Live Preview →</span></div>
+      </a>
+      <a class="card" href="./peoples-choice-exterior/">
+        <img src="./assets/exterior.jpg" alt="People's Choice Pressure Cleaning" />
+        <div class="body"><div class="tag">Exterior &amp; Painting · A+ Since 2004</div><h2>People’s Choice Exterior &amp; Painting</h2><p>Architectural transformation showcase with Residential HOA vs. Commercial track toggle.</p><span class="open">Open Live Preview →</span></div>
+      </a>
+    </div>
   </div>
 </body>
 </html>

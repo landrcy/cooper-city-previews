@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Garden Services — Landscape Design, Hedges &amp; Irrigation in Davie &amp; Cooper City</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --dark: #15221B;
+      --leaf: #2A5B40;
+      --terra: #C6734F;
+      --cream: #F6F4EE;
+      --muted: #58665E;
+      --border: #DCD8CE;
+    }
+    body { font-family: 'Inter', sans-serif; background: var(--cream); color: var(--dark); line-height: 1.6; padding-bottom: 72px; }
+    h1, h2, h3 { font-family: 'Lora', Georgia, serif; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: 1160px; margin: 0 auto; padding: 0 22px; }
+
+    header { background: var(--dark); color: #F6F4EE; padding: 16px 0; position: sticky; top: 0; z-index: 40; }
+    .nav { display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-family: 'Lora', serif; font-size: 21px; font-weight: 700; display: flex; align-items: center; gap: 10px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 22px; border-radius: 8px; font-weight: 700; font-size: 14px; border: none; cursor: pointer; }
+    .btn-terra { background: var(--terra); color: #FFFFFF; }
+    .btn-leaf { background: var(--leaf); color: #FFFFFF; }
+
+    /* Overlapping Botanical Frame Hero */
+    .hero { background: var(--dark); color: #F6F4EE; padding: 54px 0 110px; }
+    .hero-inner { display: grid; grid-template-columns: 1fr 1.1fr; gap: 40px; align-items: center; }
+    .hero h1 { font-size: clamp(34px, 4.4vw, 50px); line-height: 1.1; margin-bottom: 16px; }
+    .hero p { color: #C5D3CA; font-size: 16px; margin-bottom: 24px; }
+    .hero-img-box { border-radius: 16px; overflow: hidden; border: 1px solid rgba(255,255,255,0.14); box-shadow: 0 30px 70px rgba(0,0,0,0.4); }
+    .hero-img-box img { width: 100%; height: 390px; object-fit: cover; display: block; }
+
+    /* Floating Review Metric Strip */
+    .metrics { margin-top: -64px; position: relative; z-index: 10; }
+    .metric-bar { background: #FFFFFF; border: 1px solid var(--border); border-radius: 16px; padding: 24px 30px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; box-shadow: 0 20px 50px rgba(21,34,27,0.08); }
+    .mv { font-family: 'Lora', serif; font-size: 28px; font-weight: 700; color: var(--leaf); }
+    .ml { font-size: 12px; color: var(--muted); font-weight: 600; }
+
+    /* Interactive Landscape & Irrigation Scope Builder */
+    section { padding: 72px 0; }
+    .scope-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 32px; align-items: start; }
+    .pill-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 20px; }
+    .sp-card { padding: 18px; border-radius: 12px; border: 1.5px solid var(--border); background: #FFFFFF; cursor: pointer; text-align: left; font-family: inherit; transition: 0.15s; }
+    .sp-card strong { display: block; font-size: 15px; color: var(--dark); margin-bottom: 4px; }
+    .sp-card span { font-size: 12px; color: var(--muted); }
+    .sp-card.on { border-color: var(--leaf); background: #E9F3ED; }
+    .quote-panel { background: #FFFFFF; border: 1px solid var(--border); border-radius: 16px; padding: 28px; }
+    .quote-panel input, .quote-panel textarea { width: 100%; padding: 11px 13px; border-radius: 8px; border: 1px solid var(--border); background: var(--cream); margin-bottom: 12px; font-family: inherit; font-size: 14px; }
+    #gOk { display: none; margin-top: 10px; padding: 12px; border-radius: 8px; background: #DCFCE7; color: #14532D; font-weight: 700; font-size: 13px; }
+
+    footer { background: var(--dark); color: #C5D3CA; padding: 40px 0; font-size: 14px; }
+    .mobile-bar { display: none; position: fixed; bottom: 0; left: 0; right: 0; background: var(--dark); padding: 10px 14px; gap: 10px; z-index: 50; }
+    .mobile-bar a { flex: 1; text-align: center; padding: 12px; border-radius: 8px; font-weight: 700; font-size: 14px; }
+    .mobile-bar .c { background: #FFFFFF; color: var(--dark); }
+    .mobile-bar .q { background: var(--terra); color: #FFFFFF; }
+
+    @media (max-width: 860px) {
+      .hero-inner, .scope-grid, .pill-grid { grid-template-columns: 1fr; }
+      .metric-bar { grid-template-columns: repeat(2, 1fr); }
+      .mobile-bar { display: flex; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="logo">Garden Services <span style="font-family:'Inter',sans-serif;font-size:12px;color:#A7C4B3;font-weight:600;">· Davie &amp; Cooper City</span></div>
+      <div style="display:flex;gap:14px;align-items:center;">
+        <a href="tel:+19546808100" style="font-size:14px;font-weight:700;">(954) 680-8100</a>
+        <a class="btn btn-terra" href="#planner">Plan Your Yard</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <div style="font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:#E6A98F;font-weight:700;margin-bottom:12px;">5800 SW 110th Ave, Davie 33328 · 1.4 Miles From Cooper City</div>
+        <h1>Tropical Landscaping, Clusia Hedges &amp; Precision Irrigation.</h1>
+        <p>From complex sprinkler diagnostics and lush privacy hedge installations to full backyard renovations and tree trimming—trusted by 74+ Davie and Cooper City homeowners.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;">
+          <a class="btn btn-terra" href="#planner">Build Your Yard Scope →</a>
+          <a class="btn" style="background:rgba(255,255,255,0.1);color:#FFFFFF;" href="tel:+19546808100">Call (954) 680-8100</a>
+        </div>
+      </div>
+      <div class="hero-img-box">
+        <img src="../assets/garden.jpg" alt="South Florida tropical garden with clusia hedges, bromeliads, and morning irrigation mist" />
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap metrics">
+    <div class="metric-bar">
+      <div><div class="mv">4.7★</div><div class="ml">74+ Local Reviews</div></div>
+      <div><div class="mv">9.5/10</div><div class="ml">Customer Service Score</div></div>
+      <div><div class="mv">9.3/10</div><div class="ml">On-Time Completion</div></div>
+      <div><div class="mv">33328</div><div class="ml">SW 110th Ave Base</div></div>
+    </div>
+  </div>
+
+  <section id="planner">
+    <div class="wrap scope-grid">
+      <div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--terra);margin-bottom:6px;">Interactive Project Planner</div>
+        <h2 style="font-size:34px;margin-bottom:8px;">What Does Your Property Need?</h2>
+        <p style="color:var(--muted);font-size:15px;">Select every service you’d like quoted—we handle irrigation, trees, sod, and hedges under one roof.</p>
+        <div class="pill-grid">
+          <button type="button" class="sp-card on" onclick="toggleSp(this, 'Sprinkler & Irrigation Repair')"><strong>Sprinkler &amp; Irrigation Repair</strong><span>Zone valves, broken heads, timer setup &amp; rust-stain checks.</span></button>
+          <button type="button" class="sp-card" onclick="toggleSp(this, 'Clusia & Privacy Hedge Install')"><strong>Clusia &amp; Privacy Hedge Install</strong><span>Dense South Florida living fences planted cleanly.</span></button>
+          <button type="button" class="sp-card" onclick="toggleSp(this, 'Tree & Palm Trimming')"><strong>Tree &amp; Palm Trimming</strong><span>Canopy lifting, frond removal &amp; storm safety shaping.</span></button>
+          <button type="button" class="sp-card" onclick="toggleSp(this, 'Full Sod Replacement')"><strong>Full Sod Replacement</strong><span>Fresh St. Augustine turf prep, grading &amp; install.</span></button>
+          <button type="button" class="sp-card" onclick="toggleSp(this, 'Tropical Garden Renovation')"><strong>Tropical Garden Renovation</strong><span>Bromeliads, palms, rock borders &amp; lighting-ready beds.</span></button>
+          <button type="button" class="sp-card" onclick="toggleSp(this, 'Drainage & Grading Fixes')"><strong>Drainage &amp; Grading Fixes</strong><span>Solve standing rainwater around patios and walkways.</span></button>
+        </div>
+      </div>
+      <div class="quote-panel">
+        <h3 style="font-size:24px;margin-bottom:6px;">Request Your Free On-Site Estimate</h3>
+        <p style="font-size:13px;color:var(--muted);margin-bottom:16px;">Mon–Fri 8:00 AM – 5:00 PM · Prompt local estimates across Davie &amp; Cooper City.</p>
+        <form id="gForm">
+          <input required placeholder="Your Name" />
+          <input required type="tel" placeholder="Phone Number (954)..." />
+          <input required placeholder="Property Address / Neighborhood" />
+          <textarea id="gScope" rows="3">Selected: Sprinkler & Irrigation Repair</textarea>
+          <button type="submit" class="btn btn-leaf" style="width:100%;padding:14px;">Book My Landscape Walkthrough</button>
+          <div id="gOk">✓ Request sent! Garden Services will call you back — or dial (954) 680-8100.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;">
+      <div><strong style="color:#FFFFFF;">Garden Services</strong> · 5800 SW 110th Ave, Davie, FL 33328</div>
+      <div>Call: <a href="tel:+19546808100" style="color:#E6A98F;font-weight:700;">(954) 680-8100</a> · Mon–Fri 8AM–5PM</div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a class="c" href="tel:+19546808100">Call (954) 680-8100</a>
+    <a class="q" href="#planner">Plan Yard</a>
+  </div>
+
+  <script>
+    const picked = new Set(['Sprinkler & Irrigation Repair']);
+    function toggleSp(btn, label) {
+      btn.classList.toggle('on');
+      if (picked.has(label)) picked.delete(label); else picked.add(label);
+      document.getElementById('gScope').value = picked.size ? "Selected: " + Array.from(picked).join(", ") : "General Yard Consultation";
+    }
+    document.getElementById('gForm').addEventListener('submit', e => { e.preventDefault(); document.getElementById('gOk').style.display = 'block'; });
+  </script>
+</body>
+</html>

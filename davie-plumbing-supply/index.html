@@ -3,192 +3,206 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Davie Plumbing & Supply — Cooper City & Davie, FL</title>
+  <title>Davie Plumbing &amp; Supply — Serving Davie &amp; Cooper City Since 2003</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
-      --primary: #1E3A5F;
-      --primary-dark: #0F172A;
-      --accent: #F59E0B;
-      --accent-soft: #FEF3C7;
-      --ink: #0F172A;
-      --muted: #64748B;
-      --bg: #F8FAFC;
-      --white: #FFFFFF;
-      --border: #E2E8F0;
+      --slate: #111827;
+      --copper: #B85D2B;
+      --copper-light: #FDF1E9;
+      --paper: #F7F5F0;
+      --ink: #1F2937;
+      --muted: #5B6472;
+      --border: #DFDBD2;
     }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--white); line-height: 1.55; padding-bottom: 72px; }
+    body { font-family: 'Inter', sans-serif; background: var(--paper); color: var(--ink); line-height: 1.6; padding-bottom: 72px; }
+    h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif; }
     a { color: inherit; text-decoration: none; }
-    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
-    .topbar { background: var(--primary-dark); color: #E2E8F0; font-size: 13px; padding: 9px 0; }
-    .topbar-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
-    .topbar strong { color: var(--accent); }
-    header { position: sticky; top: 0; z-index: 40; background: rgba(255,255,255,0.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
-    .nav { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; gap: 16px; }
-    .brand { font-size: 19px; font-weight: 800; letter-spacing: -0.02em; display: flex; align-items: center; gap: 10px; }
-    .mark { width: 34px; height: 34px; border-radius: 8px; background: var(--primary); color: var(--white); display: grid; place-items: center; font-weight: 900; font-size: 15px; }
-    .nav-cta { display: flex; align-items: center; gap: 14px; }
-    .phone { font-weight: 700; font-size: 15px; }
-    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 20px; border-radius: 8px; font-weight: 700; font-size: 14px; border: none; cursor: pointer; }
-    .btn-accent { background: var(--accent); color: #0F172A; }
-    .btn-primary { background: var(--primary); color: var(--white); }
-    .btn-outline { background: transparent; color: var(--white); border: 1.5px solid rgba(255,255,255,0.35); }
-    .hero { background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%); color: var(--white); padding: 60px 0 68px; }
-    .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: center; }
-    .badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.12); color: var(--accent); border: 1px solid rgba(255,255,255,0.22); padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; margin-bottom: 16px; }
-    .hero h1 { font-size: clamp(30px, 4.2vw, 44px); line-height: 1.12; letter-spacing: -0.02em; margin-bottom: 16px; }
-    .hero p.lead { font-size: 16px; color: #E2E8F0; margin-bottom: 22px; max-width: 520px; }
-    .points { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; margin-bottom: 26px; font-size: 14px; }
-    .points li::before { content: "✓ "; color: var(--accent); font-weight: 900; }
-    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
-    .quote-card { background: var(--white); color: var(--ink); border-radius: 14px; padding: 26px; box-shadow: 0 24px 60px rgba(0,0,0,0.24); }
-    .quote-card h2 { font-size: 20px; margin-bottom: 6px; }
-    .quote-card p { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
-    .field { margin-bottom: 12px; }
-    .field label { display: block; font-size: 12px; font-weight: 700; margin-bottom: 4px; }
-    .field input, .field select { width: 100%; padding: 10px 12px; border: 1px solid #CBD5E1; border-radius: 8px; font-size: 14px; font-family: inherit; }
-    #ok { display: none; margin-top: 12px; padding: 12px; border-radius: 8px; background: #DCFCE7; color: #15803D; font-size: 13px; font-weight: 700; }
-    .proof { background: var(--bg); border-bottom: 1px solid var(--border); padding: 24px 0; }
-    .proof-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; text-align: center; }
-    .proof-num { font-size: 24px; font-weight: 800; color: var(--primary); }
-    .proof-lbl { font-size: 12px; color: var(--muted); font-weight: 600; }
-    section { padding: 60px 0; }
-    .sec-head { text-align: center; max-width: 620px; margin: 0 auto 36px; }
-    .sec-head h2 { font-size: 30px; margin-bottom: 8px; letter-spacing: -0.02em; }
-    .sec-head p { color: var(--muted); font-size: 15px; }
-    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-    .card { background: var(--white); border: 1px solid var(--border); border-radius: 12px; padding: 22px; }
-    .icon { width: 40px; height: 40px; border-radius: 10px; background: var(--accent-soft); color: var(--primary); display: grid; place-items: center; font-weight: 900; margin-bottom: 12px; }
-    .card h3 { font-size: 16px; margin-bottom: 6px; }
-    .card p { font-size: 14px; color: var(--muted); }
-    .alt { background: var(--bg); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-    .areas { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
-    .area-pill { padding: 8px 14px; background: var(--white); border: 1px solid var(--border); border-radius: 999px; font-size: 13px; font-weight: 600; }
-    footer { background: var(--primary-dark); color: #CBD5E1; padding: 38px 0; font-size: 14px; }
-    .foot-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px; }
-    .mobile-bar { display: none; position: fixed; bottom: 0; left: 0; right: 0; background: var(--primary-dark); padding: 10px 14px; gap: 10px; z-index: 50; }
-    .mobile-bar a { flex: 1; text-align: center; padding: 12px; border-radius: 8px; font-weight: 700; font-size: 14px; }
-    .mobile-bar .call { background: var(--white); color: var(--ink); }
-    .mobile-bar .quote { background: var(--accent); color: var(--ink); }
-    @media (max-width: 820px) {
-      .nav-cta .phone { display: none; }
-      .hero-grid, .grid-3 { grid-template-columns: 1fr; }
-      .proof-grid { grid-template-columns: repeat(2, 1fr); }
-      .points { grid-template-columns: 1fr; }
+    .wrap { max-width: 1160px; margin: 0 auto; padding: 0 22px; }
+
+    /* Heritage Masthead */
+    .masthead { background: var(--slate); color: #E5E7EB; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; padding: 10px 0; border-bottom: 2px solid var(--copper); }
+    .mast-in { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+    header { background: #FFFFFF; border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 40; }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; gap: 14px; }
+    .brand { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 800; color: var(--slate); }
+    .brand small { display: block; font-family: 'Inter', sans-serif; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--copper); font-weight: 700; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 22px; border-radius: 6px; font-weight: 700; font-size: 14px; border: none; cursor: pointer; }
+    .btn-copper { background: var(--copper); color: #FFFFFF; }
+    .btn-slate { background: var(--slate); color: #FFFFFF; }
+
+    /* Editorial Framed Hero */
+    .hero { padding: 54px 0 64px; }
+    .hero-top { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: end; margin-bottom: 32px; }
+    .hero h1 { font-size: clamp(34px, 4.6vw, 52px); line-height: 1.08; color: var(--slate); }
+    .hero-meta { border-left: 3px solid var(--copper); padding-left: 20px; }
+    .hero-meta p { font-size: 15px; color: var(--muted); margin-bottom: 18px; }
+    .hero-frame { position: relative; border-radius: 14px; overflow: hidden; height: 420px; border: 1px solid var(--border); box-shadow: 0 24px 60px rgba(17,24,39,0.1); }
+    .hero-frame img { width: 100%; height: 100%; object-fit: cover; }
+    .store-card { position: absolute; bottom: 20px; right: 20px; background: rgba(17,24,39,0.92); color: #FFFFFF; padding: 18px 22px; border-radius: 10px; max-width: 340px; border-left: 4px solid var(--copper); }
+
+    /* Dual Mode Switcher (Service vs Walk-In Supply Counter) */
+    .switcher-sec { background: #FFFFFF; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 72px 0; }
+    .tab-bar { display: inline-flex; background: var(--paper); padding: 6px; border-radius: 10px; border: 1px solid var(--border); margin-bottom: 32px; }
+    .tab-btn { padding: 12px 22px; border-radius: 7px; border: none; background: transparent; font-weight: 700; font-size: 14px; cursor: pointer; color: var(--muted); font-family: inherit; }
+    .tab-btn.active { background: var(--slate); color: #FFFFFF; }
+    .panel-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: start; }
+    .svc-list { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .svc-item { padding: 20px; border: 1px solid var(--border); border-radius: 10px; background: var(--paper); }
+    .svc-item h3 { font-size: 17px; margin-bottom: 6px; color: var(--slate); }
+    .svc-item p { font-size: 13px; color: var(--muted); }
+    .side-box { background: var(--slate); color: #F9FAFB; border-radius: 12px; padding: 28px; }
+    .side-box input, .side-box select { width: 100%; padding: 11px 13px; border-radius: 6px; border: 1px solid #374151; background: #1F2937; color: #FFFFFF; margin-bottom: 11px; font-family: inherit; font-size: 14px; }
+    #pOk { display: none; margin-top: 10px; padding: 10px; border-radius: 6px; background: #14532D; color: #DCFCE7; font-size: 13px; font-weight: 600; }
+
+    /* Timeline */
+    .timeline { padding: 68px 0; }
+    .t-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 28px; }
+    .t-card { background: #FFFFFF; border: 1px solid var(--border); border-top: 3px solid var(--copper); border-radius: 8px; padding: 22px; }
+    .t-yr { font-family: 'Playfair Display', serif; font-size: 28px; color: var(--copper); font-weight: 800; margin-bottom: 6px; }
+
+    footer { background: var(--slate); color: #D1D5DB; padding: 42px 0; font-size: 14px; }
+    .mobile-bar { display: none; position: fixed; bottom: 0; left: 0; right: 0; background: var(--slate); padding: 10px 14px; gap: 10px; z-index: 50; }
+    .mobile-bar a { flex: 1; text-align: center; padding: 12px; border-radius: 6px; font-weight: 700; font-size: 14px; }
+    .mobile-bar .c { background: #FFFFFF; color: var(--slate); }
+    .mobile-bar .q { background: var(--copper); color: #FFFFFF; }
+
+    @media (max-width: 860px) {
+      .hero-top, .panel-grid, .svc-list, .t-grid { grid-template-columns: 1fr; }
+      .hero-frame { height: 300px; }
+      .store-card { position: static; max-width: none; border-radius: 0; }
       .mobile-bar { display: flex; }
     }
   </style>
 </head>
 <body>
-  <div class="topbar">
-    <div class="container topbar-inner">
-      <span>★ <strong>4.5★</strong> (71 Google Reviews · A+ BBB) · Serving Cooper City & Davie, FL</span>
-      <span>Mon–Fri 8:00 AM – 5:00 PM · Call (954) 434-7477</span>
+  <div class="masthead">
+    <div class="wrap mast-in">
+      <span>EST. 2003 · A+ BBB RATED · ZERO COMPLAINTS</span>
+      <span>5911 S UNIVERSITY DR, DAVIE, FL 33328 · (954) 434-7477</span>
     </div>
   </div>
   <header>
-    <div class="container nav">
-      <div class="brand"><div class="mark">DP</div><span>Davie Plumbing & Supply</span></div>
-      <div class="nav-cta">
-        <a class="phone" href="tel:+19544347477">(954) 434-7477</a>
-        <a class="btn btn-primary" href="#quote">Free Estimate</a>
+    <div class="wrap nav">
+      <div class="brand">Davie Plumbing &amp; Supply<small>Service &amp; Walk-In Parts Counter</small></div>
+      <div style="display:flex;gap:12px;align-items:center;">
+        <a href="tel:+19544347477" style="font-weight:700;font-size:14px;">(954) 434-7477</a>
+        <a class="btn btn-copper" href="#modes">Book Service / Visit Counter</a>
       </div>
     </div>
   </header>
 
   <section class="hero">
-    <div class="container hero-grid">
-      <div>
-        <div class="badge">● Serving Davie & Cooper City Since 2003 · A+ BBB Rated</div>
-        <h1>20+ Years of Honest Local Plumbing & Hard-to-Find Parts on University Dr.</h1>
-        <p class="lead">Trusted residential & commercial plumbing repairs plus a fully stocked local supply counter right at 5911 S University Dr—minutes from every Cooper City neighborhood.</p>
-        <ul class="points">
-          <li>In Business Since 2003 (A+ BBB)</li>
-          <li>Licensed Local Service Plumbers</li>
-          <li>Walk-In Parts & Supply Counter</li>
-          <li>Upfront Honest Estimates</li>
-        </ul>
-        <div class="actions">
-          <a class="btn btn-accent" href="#quote">Request Free Quote →</a>
-          <a class="btn btn-outline" href="tel:+19544347477">Call (954) 434-7477</a>
+    <div class="wrap">
+      <div class="hero-top">
+        <h1>Two Decades of Honest Plumbing &amp; Hard-to-Find Parts on University Dr.</h1>
+        <div class="hero-meta">
+          <p>Whether you need a licensed local plumber at your Cooper City home or a hard-to-find cartridge from our neighborhood parts counter, Davie Plumbing &amp; Supply has served Broward families honestly since 2003.</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <a class="btn btn-copper" href="#modes">Schedule a Plumber</a>
+            <a class="btn btn-slate" href="tel:+19544347477">Call (954) 434-7477</a>
+          </div>
         </div>
       </div>
-      <div class="quote-card" id="quote">
-        <h2>Get Your Free Quote</h2>
-        <p>Fast local response in Cooper City & Davie, FL. Tell us what you need and we’ll call or text right back.</p>
-        <form id="f">
-          <div class="field"><label>Your Name</label><input required placeholder="Jordan Rivera" /></div>
-          <div class="field"><label>Phone Number</label><input required type="tel" placeholder="(954) 555-0199" /></div>
-          <div class="field"><label>Service Needed</label><select><option>Leak Detection & Pipe Repair</option><option>Water Heater Repair / Replace</option><option>Drain & Clog Clearing</option><option>Fixture / Toilet / Faucet Install</option><option>Parts Counter Inquiry</option></select></div>
-          <div class="field"><label>Neighborhood / ZIP</label><input required placeholder="Cooper City 33328" /></div>
-          <button type="submit" class="btn btn-primary" style="width:100%;padding:13px;">Request My Free Estimate</button>
-          <div id="ok">✓ Thanks! Davie Plumbing & Supply will reach out shortly, or call (954) 434-7477 now.</div>
-        </form>
+      <div class="hero-frame">
+        <img src="../assets/plumbing.jpg" alt="Modern brushed stainless kitchen faucet and craftsmanship" />
+        <div class="store-card">
+          <div style="font-size:11px;text-transform:uppercase;letter-spacing:0.1em;color:#FDBA74;font-weight:700;">Walk-In Parts Counter</div>
+          <div style="font-weight:700;font-size:15px;margin:4px 0;">5911 S University Dr, Davie 33328</div>
+          <div style="font-size:12px;color:#D1D5DB;">Mon – Fri: 8:00 AM – 5:00 PM · 2 mins from Cooper City</div>
+        </div>
       </div>
     </div>
   </section>
 
-  <div class="proof">
-    <div class="container proof-grid">
-      <div><div class="proof-num">4.5★</div><div class="proof-lbl">71 Google Reviews</div></div>
-      <div><div class="proof-num">20+ Yrs</div><div class="proof-lbl">Serving Davie/Cooper City</div></div>
-      <div><div class="proof-num">A+</div><div class="proof-lbl">BBB Rating (0 Complaints)</div></div>
-      <div><div class="proof-num">Local</div><div class="proof-lbl">5911 S University Dr</div></div>
-    </div>
-  </div>
-
-  <section>
-    <div class="container">
-      <div class="sec-head">
-        <h2>Our Core Services</h2>
-        <p>Reliable residential plumbing service paired with a real neighborhood parts counter you can walk into.</p>
+  <section id="modes" class="switcher-sec">
+    <div class="wrap">
+      <div style="text-align:center;">
+        <h2 style="font-size:34px;margin-bottom:14px;">How Can We Help You Today?</h2>
+        <div class="tab-bar">
+          <button type="button" class="tab-btn active" id="tSvc" onclick="setMode('svc')">🔧 Licensed Plumbing Service</button>
+          <button type="button" class="tab-btn" id="tParts" onclick="setMode('parts')">📦 Walk-In Supply &amp; Parts Counter</button>
+        </div>
       </div>
-      <div class="grid-3">
-        <div class="card"><div class="icon">💧</div><h3>Leak Detection & Pipe Repair</h3><p>Fast slab leak, copper/PEX repiping, and valve repairs to protect cabinets, floors, and water bills.</p></div>
-        <div class="card"><div class="icon">♨</div><h3>Water Heaters (Tank & Tankless)</h3><p>Same-day repair and replacement of electric & gas residential water heaters with clean haul-away.</p></div>
-        <div class="card"><div class="icon">⛨</div><h3>Drain Clearing & Sewer Lines</h3><p>Clear backed-up kitchen sinks, showers, and main sewer lines cleanly without messy guesswork.</p></div>
-        <div class="card"><div class="icon">🔧</div><h3>Faucets, Toilets & Disposals</h3><p>Clean installation of kitchen faucets, garbage disposals, toilets, and bathroom shut-off valves.</p></div>
-        <div class="card"><div class="icon">▣</div><h3>Walk-In Plumbing Supply Counter</h3><p>Stop by 5911 S University Dr for hard-to-find cartridges, valves, fittings, and real expert advice.</p></div>
-        <div class="card"><div class="icon">✓</div><h3>Commercial & HOA Maintenance</h3><p>Dependable local service for Davie & Cooper City retail suites, offices, and property managers.</p></div>
+
+      <div class="panel-grid" id="modeSvc">
+        <div class="svc-list">
+          <div class="svc-item"><h3>Leak Detection &amp; Pipe Repair</h3><p>Pinpoint copper, PVC, and under-slab leaks cleanly before cabinets or flooring suffer water damage.</p></div>
+          <div class="svc-item"><h3>Water Heater Service</h3><p>Fast repair and replacement of standard electric, gas, and tankless water heaters across Davie &amp; Cooper City.</p></div>
+          <div class="svc-item"><h3>Faucets, Toilets &amp; Disposals</h3><p>Clean installs of kitchen sinks, pull-down faucets, garbage disposals, toilets, and angle-stop valves.</p></div>
+          <div class="svc-item"><h3>Drain &amp; Sewer Clearing</h3><p>Clear stubborn kitchen, shower, and main-line backups without guesswork or messy surprises.</p></div>
+        </div>
+        <div class="side-box">
+          <h3 style="font-size:22px;margin-bottom:6px;">Request a Service Call</h3>
+          <p style="font-size:13px;color:#9CA3AF;margin-bottom:16px;">Mon–Fri 8AM–5PM · Honest upfront estimates.</p>
+          <form id="pForm">
+            <input required placeholder="Your Name" />
+            <input required type="tel" placeholder="Phone Number" />
+            <select>
+              <option>Active Leak / Pipe Repair</option>
+              <option>Water Heater Repair or Install</option>
+              <option>Drain / Clog Clearing</option>
+              <option>Faucet / Toilet / Disposal Install</option>
+            </select>
+            <input required placeholder="Cooper City / Davie Address or ZIP" />
+            <button type="submit" class="btn btn-copper" style="width:100%;">Request Callback</button>
+            <div id="pOk">✓ Request received! Call (954) 434-7477 for immediate assistance.</div>
+          </form>
+        </div>
+      </div>
+
+      <div class="panel-grid" id="modeParts" style="display:none;">
+        <div class="svc-list">
+          <div class="svc-item"><h3>Faucet Cartridges &amp; Stems</h3><p>Bring in your old valve stem or shower cartridge—we match OEM Moen, Delta, Kohler &amp; older Florida brass fixtures.</p></div>
+          <div class="svc-item"><h3>Toilet Fill Valves &amp; Flappers</h3><p>Commercial-grade internal parts that outlast big-box store plastic kits.</p></div>
+          <div class="svc-item"><h3>Copper, PEX &amp; PVC Fittings</h3><p>Shut-off valves, braided supply lines, wax rings, couplings, and repair sleeves stocked daily.</p></div>
+          <div class="svc-item"><h3>Real Counter Expertise</h3><p>No wandering 40 empty aisles—get straight answers from seasoned Davie plumbing pros.</p></div>
+        </div>
+        <div class="side-box">
+          <h3 style="font-size:22px;margin-bottom:8px;">Visit Our Davie Counter</h3>
+          <p style="font-size:14px;color:#D1D5DB;margin-bottom:14px;"><strong>5911 S University Dr, Davie, FL 33328</strong><br/>Right between Stirling Rd &amp; Griffin Rd — 2 minutes from Cooper City.</p>
+          <p style="font-size:13px;color:#9CA3AF;margin-bottom:18px;">Hours: Monday – Friday, 8:00 AM – 5:00 PM<br/>Phone: (954) 434-7477</p>
+          <a class="btn btn-copper" style="width:100%;" href="tel:+19544347477">Call Counter to Check Part Stock</a>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="alt">
-    <div class="container">
-      <div class="sec-head">
-        <h2>Proudly Serving Cooper City &amp; Surrounding Broward Communities</h2>
-        <p>Fast local scheduling across HOA neighborhoods and family homes.</p>
-      </div>
-      <div class="areas">
-        <span class="area-pill">Cooper City (33328 / 33330)</span>
-        <span class="area-pill">Embassy Lakes</span>
-        <span class="area-pill">Monterra</span>
-        <span class="area-pill">Rock Creek</span>
-        <span class="area-pill">Davie</span>
-        <span class="area-pill">Southwest Ranches</span>
-        <span class="area-pill">Pembroke Pines</span>
-        <span class="area-pill">Plantation</span>
-        <span class="area-pill">Weston</span>
+  <section class="timeline">
+    <div class="wrap">
+      <h2 style="font-size:32px;text-align:center;">A Track Record Built Right Here in Broward</h2>
+      <div class="t-grid">
+        <div class="t-card"><div class="t-yr">2003</div><strong>Incorporated in Davie</strong><p style="font-size:13px;color:var(--muted);margin-top:4px;">Founded locally as DHK Plumbing &amp; Supply Inc. by Daniel Kelljchian.</p></div>
+        <div class="t-card"><div class="t-yr">A+</div><strong>BBB Rating</strong><p style="font-size:13px;color:var(--muted);margin-top:4px;">Zero complaints filed with the Better Business Bureau over the last 3 years.</p></div>
+        <div class="t-card"><div class="t-yr">4.5★</div><strong>71+ Local Reviews</strong><p style="font-size:13px;color:var(--muted);margin-top:4px;">Trusted by generations of Davie and Cooper City homeowners &amp; contractors.</p></div>
+        <div class="t-card"><div class="t-yr">2-in-1</div><strong>Service + Counter</strong><p style="font-size:13px;color:var(--muted);margin-top:4px;">Both residential plumbing repair and a real neighborhood parts counter.</p></div>
       </div>
     </div>
   </section>
 
   <footer>
-    <div class="container foot-inner">
-      <div><strong>Davie Plumbing & Supply</strong><br/>5911 S University Dr, Davie, FL 33328 (2 Mins from Cooper City)</div>
-      <div>Call: <a href="tel:+19544347477"><strong>(954) 434-7477</strong></a><br/>Mon–Fri 8:00 AM – 5:00 PM</div>
+    <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:18px;">
+      <div><strong style="color:#FFFFFF;">Davie Plumbing &amp; Supply</strong><br/>5911 S University Dr, Davie, FL 33328</div>
+      <div>Phone: <a href="tel:+19544347477" style="color:#FDBA74;font-weight:700;">(954) 434-7477</a> · Mon–Fri 8AM–5PM</div>
     </div>
   </footer>
 
   <div class="mobile-bar">
-    <a class="call" href="tel:+19544347477">Call (954) 434-7477</a>
-    <a class="quote" href="#quote">Free Quote</a>
+    <a class="c" href="tel:+19544347477">Call (954) 434-7477</a>
+    <a class="q" href="#modes">Service / Parts</a>
   </div>
+
   <script>
-    document.getElementById("f").addEventListener("submit", e => {
-      e.preventDefault(); document.getElementById("ok").style.display = "block"; e.target.reset();
-    });
+    function setMode(m) {
+      document.getElementById('modeSvc').style.display = m === 'svc' ? 'grid' : 'none';
+      document.getElementById('modeParts').style.display = m === 'parts' ? 'grid' : 'none';
+      document.getElementById('tSvc').classList.toggle('active', m === 'svc');
+      document.getElementById('tParts').classList.toggle('active', m === 'parts');
+    }
+    document.getElementById('pForm').addEventListener('submit', e => { e.preventDefault(); document.getElementById('pOk').style.display = 'block'; });
   </script>
 </body>
 </html>

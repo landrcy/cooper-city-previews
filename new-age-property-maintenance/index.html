@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New Age Property Maintenance — 24/7 Tree Trimming &amp; Removal in Broward</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #0E1310;
+      --card: #161F1A;
+      --amber: #EAB308;
+      --green: #22C55E;
+      --ink: #F8FAF8;
+      --muted: #9AA8A0;
+      --border: #25332B;
+    }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; padding-bottom: 72px; }
+    h1, h2, h3 { font-family: 'Outfit', sans-serif; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: 1160px; margin: 0 auto; padding: 0 22px; }
+
+    header { border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 40; background: rgba(14,19,16,0.92); backdrop-filter: blur(10px); }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; }
+    .logo { font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 18px; letter-spacing: 0.02em; }
+    .logo span { color: var(--amber); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 22px; border-radius: 10px; font-weight: 700; font-size: 14px; border: none; cursor: pointer; }
+    .btn-amber { background: var(--amber); color: #0E1310; }
+    .btn-ghost { background: transparent; border: 1px solid var(--border); color: var(--ink); }
+
+    /* High-Contrast Dark Arborist Hero */
+    .hero { padding: 54px 0 68px; }
+    .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 36px; align-items: center; }
+    .pill { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: rgba(234,179,8,0.14); border: 1px solid rgba(234,179,8,0.4); color: var(--amber); font-size: 12px; font-weight: 700; margin-bottom: 16px; }
+    .hero h1 { font-size: clamp(34px, 4.6vw, 54px); line-height: 1.05; margin-bottom: 16px; }
+    .hero p { color: var(--muted); font-size: 16px; margin-bottom: 24px; }
+    .photo-card { border-radius: 18px; overflow: hidden; border: 1px solid var(--border); position: relative; }
+    .photo-card img { width: 100%; height: 420px; object-fit: cover; display: block; }
+    .photo-tag { position: absolute; bottom: 16px; left: 16px; background: rgba(14,19,16,0.9); border: 1px solid var(--border); padding: 10px 14px; border-radius: 10px; font-size: 12px; }
+
+    /* Interactive Tree Scope Estimator */
+    section { padding: 68px 0; border-top: 1px solid var(--border); }
+    .est-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+    .panel { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px; }
+    .job-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 16px 0 22px; }
+    .jbtn { padding: 14px; border-radius: 10px; border: 1px solid var(--border); background: var(--bg); color: var(--ink); text-align: left; cursor: pointer; font-family: inherit; }
+    .jbtn strong { display: block; font-size: 14px; margin-bottom: 2px; }
+    .jbtn span { font-size: 12px; color: var(--muted); }
+    .jbtn.active { border-color: var(--amber); background: rgba(234,179,8,0.1); }
+    .range-row { margin: 18px 0; }
+    input[type=range] { width: 100%; accent-color: var(--amber); }
+    .crew-out { padding: 16px; border-radius: 12px; background: var(--bg); border: 1px solid var(--border); margin-top: 14px; }
+    .panel input[type=text], .panel input[type=tel], .panel textarea { width: 100%; padding: 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--ink); font-family: inherit; font-size: 14px; margin-bottom: 10px; }
+    #tOk { display: none; margin-top: 10px; padding: 12px; border-radius: 8px; background: #14532D; color: #DCFCE7; font-size: 13px; font-weight: 700; }
+
+    .feats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 28px; }
+    .fcard { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 24px; }
+    .fcard h3 { font-size: 18px; margin-bottom: 6px; color: var(--amber); }
+    .fcard p { font-size: 13px; color: var(--muted); }
+
+    footer { border-top: 1px solid var(--border); padding: 38px 0; font-size: 13px; color: var(--muted); }
+    .mobile-bar { display: none; position: fixed; bottom: 0; left: 0; right: 0; background: #0A0E0C; border-top: 1px solid var(--border); padding: 10px 14px; gap: 10px; z-index: 50; }
+    .mobile-bar a { flex: 1; text-align: center; padding: 12px; border-radius: 10px; font-weight: 700; font-size: 14px; }
+    .mobile-bar .c { background: var(--ink); color: var(--bg); }
+    .mobile-bar .q { background: var(--amber); color: var(--bg); }
+
+    @media (max-width: 860px) {
+      .hero-grid, .est-grid, .feats, .job-btns { grid-template-columns: 1fr; }
+      .photo-card img { height: 280px; }
+      .mobile-bar { display: flex; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="logo">NEW AGE <span>PROPERTY MAINTENANCE</span></div>
+      <div style="display:flex;gap:12px;align-items:center;">
+        <a href="tel:+17542447726" style="font-weight:700;font-size:14px;">(754) 244-7726</a>
+        <a class="btn btn-amber" href="#scope">24/7 Free Quote</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" style="border:none;">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="pill">★ 4.9 Rated (94 Reviews) · Open 24/7 · Hollywood, Davie &amp; Cooper City</div>
+        <h1>Safe Mango, Palm &amp; Large Oak Tree Care — Zero Property Damage.</h1>
+        <p>Led by Daniel and our careful Broward crew, we prune towering mango &amp; royal palm canopies, remove hazardous trunks safely near roofs and fences, and leave your yard cleaner than we found it.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;">
+          <a class="btn btn-amber" href="#scope">Estimate Your Tree Job →</a>
+          <a class="btn btn-ghost" href="tel:+17542447726">Call 24/7: (754) 244-7726</a>
+        </div>
+      </div>
+      <div class="photo-card">
+        <img src="../assets/trees.jpg" alt="Manicured South Florida live oak, royal palms, and mango trees over sunlit yard" />
+        <div class="photo-tag"><strong style="color:var(--amber);">Neighbor-Safe Rigging</strong> · Full Debris Haul-Away Included</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scope">
+    <div class="wrap est-grid">
+      <div class="panel">
+        <h2 style="font-size:28px;margin-bottom:6px;">Interactive Tree &amp; Canopy Estimator</h2>
+        <p style="font-size:13px;color:var(--muted);">Choose the work you need so Daniel can give you a fast, fair quote.</p>
+        <div class="job-btns">
+          <button type="button" class="jbtn active" onclick="pickJob(this,'Mango & Fruit Tree Pruning','1–2 hr precision canopy thin')"><strong>Mango / Fruit Tree Pruning</strong><span>Healthy yield + hurricane clearance</span></button>
+          <button type="button" class="jbtn" onclick="pickJob(this,'Royal & Coconut Palm Trimming','Fast palm boot & seed-pod clean')"><strong>Palm Trimming</strong><span>Royal, coconut, foxtail &amp; queen palms</span></button>
+          <button type="button" class="jbtn" onclick="pickJob(this,'Full Hazardous Tree Removal','Sectional rigging near roofs/fences')"><strong>Large Tree Removal</strong><span>Safe takedown + stump options</span></button>
+          <button type="button" class="jbtn" onclick="pickJob(this,'24/7 Emergency Storm Cleanup','Priority same-day dispatch')"><strong>24/7 Storm Emergency</strong><span>Downed limbs &amp; urgent clearing</span></button>
+        </div>
+        <div class="range-row">
+          <div style="display:flex;justify-content:space-between;font-size:13px;font-weight:700;margin-bottom:6px;">
+            <span>Number of Trees / Palms</span><span id="cntLbl" style="color:var(--amber);">3 Trees</span>
+          </div>
+          <input id="cntRange" type="range" min="1" max="15" value="3" oninput="updTree()" />
+        </div>
+        <div class="crew-out">
+          <div style="font-size:11px;text-transform:uppercase;letter-spacing:0.1em;color:var(--muted);">Recommended Setup</div>
+          <div id="crewTxt" style="font-weight:700;font-size:15px;color:var(--amber);margin-top:4px;">Mango &amp; Fruit Tree Pruning · 3 Trees (1–2 hr precision canopy thin)</div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3 style="font-size:24px;margin-bottom:6px;">Book Daniel’s Free Onsite Quote</h3>
+        <p style="font-size:13px;color:var(--muted);margin-bottom:14px;">Fair upfront pricing, 24/7 availability — call/text <strong>(754) 244-7726</strong> anytime.</p>
+        <form id="tForm">
+          <input type="text" required placeholder="Your Name" />
+          <input type="tel" required placeholder="Phone Number" />
+          <input type="text" required placeholder="Cooper City / Davie / Hollywood Address" />
+          <textarea id="tNote" rows="3"></textarea>
+          <button type="submit" class="btn btn-amber" style="width:100%;padding:14px;">Request Free Tree Estimate</button>
+          <div id="tOk">✓ Sent! Daniel will follow up quickly — for urgent storm work call (754) 244-7726.</div>
+        </form>
+      </div>
+    </div>
+
+    <div class="wrap feats">
+      <div class="fcard"><h3>Zero Neighbor Damage</h3><p>Controlled sectional lowering protects surrounding roofs, pool screens, pavers, and neighboring yards.</p></div>
+      <div class="fcard"><h3>Proper South FL Pruning</h3><p>Never butchered or lion-tailed—proper cuts keep mango trees productive and oaks hurricane-resilient.</p></div>
+      <div class="fcard"><h3>Spotless Final Cleanup</h3><p>Every branch, frond, and twig is chipped, hauled away, and blown spotless before we pull out.</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;">
+      <div><strong style="color:var(--ink);">New Age Property Maintenance</strong> · 6411 Hayes St, Hollywood, FL · Serving Cooper City &amp; Broward</div>
+      <div>24/7 Line: <a href="tel:+17542447726" style="color:var(--amber);font-weight:700;">(754) 244-7726</a></div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a class="c" href="tel:+17542447726">Call 24/7</a>
+    <a class="q" href="#scope">Free Quote</a>
+  </div>
+
+  <script>
+    let jName = "Mango & Fruit Tree Pruning", jDesc = "1–2 hr precision canopy thin";
+    function pickJob(el, n, d) {
+      document.querySelectorAll('.jbtn').forEach(b => b.classList.remove('active'));
+      el.classList.add('active'); jName = n; jDesc = d; updTree();
+    }
+    function updTree() {
+      const c = document.getElementById('cntRange').value;
+      document.getElementById('cntLbl').textContent = c + (c == 1 ? " Tree" : " Trees");
+      const msg = `${jName} · ${c} ${c==1?'Tree':'Trees'} (${jDesc})`;
+      document.getElementById('crewTxt').textContent = msg;
+      document.getElementById('tNote').value = msg;
+    }
+    document.getElementById('tForm').addEventListener('submit', e => { e.preventDefault(); document.getElementById('tOk').style.display = 'block'; });
+    updTree();
+  </script>
+</body>
+</html>
